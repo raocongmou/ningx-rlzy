@@ -1,0 +1,48 @@
+/* theme color */
+// $--color-primary: #c60019;
+$--color-primary: #409eff;
+$--color-danger: #E24B59;
+$--card-border-color: #e6dcdc;
+$--input-border: 1px solid #e6dcdc;
+$--table-border: 1px solid #e6dcdc;
+// $--table-header-background-color: #181212;
+$--table-current-row-background-color: rgba(198, 0, 25, .2);
+$--table-row-hover-background-color: rgba(198, 0, 25, .2);
+
+// header
+$headerBg: #FFF;
+$headerBd: #eee;
+$headerColor: #333;
+$headerHeight: 79px;
+
+// sidebar
+$sidebarBg: #eee;
+
+// $menuItemHeight: 64px;
+$menuItemHeight: 45px;
+$menuItemFontSize: 16px;
+$menuText: #333;
+// $menuActiveText: #e60023; 
+// $menuActiveText: #3485ff;
+$menuActiveText: #409EFF;
+$subMenuActiveText: $menuActiveText; // https://github.com/ElemeFE/element/issues/12951
+
+$menuBg: $sidebarBg;
+$menuTitleBg: transparent;
+$menuHover: rgba(205, 185, 185, 0.75);
+
+$subMenuBg: rgba(255, 255, 255, .2);
+$subMenuHover: rgba(205, 185, 185, 0.75);
+
+// tags-view
+$tagsViewItemActiveBg: #fff;
+// $tagsViewItemActiveBd: #c60019;
+$tagsViewItemActiveBd: #409eff;
+// $tagsViewItemActiveColor: #c60019;
+$tagsViewItemActiveColor: #409eff;
+
+// footer
+// $appFooterBd: #e60023;
+$appFooterBd: #409eff;
+$appFooterBg: #383435;
+$appFooterColor: #999;

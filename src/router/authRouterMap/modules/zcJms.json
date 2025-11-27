@@ -1,0 +1,120 @@
+[
+  {
+    "path": "/zcJms",
+    "component": "Layout",
+    "meta": {
+      "title": "中车减免税货物管理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "PrjBaApply",
+        "name": "PrjBaApply",
+        "component": "PrjBaApply",
+        "meta": {
+          "title": "减免税项目申请",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "PrjBaSetting",
+        "name": "PrjBaSetting",
+        "component": "PrjBaSetting",
+        "meta": {
+          "title": "减免税项目申请默认值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "GdsSupervision",
+        "name": "GdsSupervision",
+        "component": "GdsSupervision",
+        "meta": {
+          "title": "减免税货物异地监管",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "GdsSupervisionRemove",
+        "name": "GdsSupervisionRemove",
+        "component": "GdsSupervisionRemove",
+        "meta": {
+          "title": "减免税货物解除监管",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "PrjNb",
+        "name": "PrjNb",
+        "component": "PrjNb",
+        "meta": {
+          "title": "减免税货物年报上报",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "GoodsIn",
+        "name": "GoodsIn",
+        "component": "GoodsIn",
+        "meta": {
+          "title": "减免税货物入库",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "GoodsOut",
+        "name": "GoodsOut",
+        "component": "GoodsOut",
+        "meta": {
+          "title": "减免税货物领料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ProduceIn",
+        "name": "ProduceIn",
+        "component": "ProduceIn",
+        "meta": {
+          "title": "减免税成品入库",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ProduceOut",
+        "name": "ProduceOut",
+        "component": "ProduceOut",
+        "meta": {
+          "title": "减免税成品出库",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "GoodsStock",
+        "name": "GoodsStock",
+        "component": "GoodsStock",
+        "meta": {
+          "title": "减免税货物库存情况",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ProduceStock",
+        "name": "ProduceStock",
+        "component": "ProduceStock",
+        "meta": {
+          "title": "减免税成品库存情况",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "GdsWarning",
+        "name": "GdsWarning",
+        "component": "GdsWarning",
+        "meta": {
+          "title": "减免税货物管理预警提示",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  }
+]

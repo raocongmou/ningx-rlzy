@@ -1,0 +1,221 @@
+.side-menu {
+  padding: 8px;
+  background-color: transparent !important;
+
+  .el-submenu {
+    overflow: hidden;
+  }
+
+  a > .el-menu-item,
+  .el-submenu > .el-submenu__title {
+    margin-left: -56px;
+    padding: 0;
+    height: $menuItemHeight !important;
+    line-height: $menuItemHeight !important;
+  }
+
+  .el-submenu__title i {
+    color: currentColor;
+  }
+
+  > .menu-wrapper > .el-submenu > .el-menu {
+    border: 1px solid rgba(127, 200, 255, .2) !important;
+  }
+
+  > .menu-wrapper > a,
+  > .menu-wrapper > .el-submenu {
+    margin-bottom: 10px;
+  }
+
+  > .menu-wrapper > a > .el-menu-item,
+  > .menu-wrapper > .el-submenu > .el-submenu__title {
+    display: flex;
+    align-items: center;
+
+    margin-left: 0;
+    padding: 0 !important;
+    height: $menuItemHeight !important;
+    line-height: $menuItemHeight !important;
+    background-color: $menuTitleBg !important;
+    border-radius: 4px;
+  }
+}
+
+.side-menu-submenu {
+
+  a > .el-menu-item,
+  .el-submenu__title {
+    height: $menuItemHeight !important;
+    line-height: $menuItemHeight !important;
+  }
+
+  .el-submenu__title i {
+    color: currentColor;
+  }
+}
+
+.hideSidebar {
+
+  .submenu-title-noDropdown .el-tooltip .svg-icon,
+  .el-submenu > .el-submenu__title .svg-icon {
+    margin-left: 12px !important;
+  }
+}
+
+.navbar {
+  background-color: #EDEDED;
+  // background-color: $headerBg;
+}
+
+.sidebar-container {
+  background-color: $sidebarBg;
+}
+
+.hamburger-container {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 8px 10px;
+  line-height: 1;
+  height: 34px;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0);
+  transition: background .3s;
+  -webkit-tap-highlight-color: transparent;
+  z-index: 20;
+
+  &:hover {
+    background: rgba(0, 0, 0, .15)
+  }
+}
+
+.tags-view-container {
+  position: relative;
+  padding-left: 40px !important;
+  // z-index: 2;
+
+  .tags-view-item:first-of-type {
+    margin-left: 0 !important;
+  }
+}
+
+.navbar .app-breadcrumb {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 50px;
+  margin-left: 10px;
+
+  .el-breadcrumb__separator,
+  .el-breadcrumb__inner > a {
+    color: rgba(255, 255, 255, .3);
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  .no-redirect {
+    color: #97a8be;
+    cursor: text;
+  }
+}
+
+.app-wrapper {
+  .el-menu.el-menu--horizontal {
+    border: none;
+  }
+
+  .icon {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    overflow: hidden;
+  }
+
+  .formBox,
+  .el-card.is-always-shadow {
+    border-color: #d9d9d9;
+    border-radius: 0;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 0 3px 0 rgba(0, 0, 0, 0.04);
+  }
+
+  .modify-dialog .el-dialog__header {
+    padding: 10px 20px !important;
+    line-height: 42px !important;
+  }
+
+  .el-input--small .el-input__icon {
+    height: 32px !important;
+  }
+
+  .app-main {
+    .el-table__body .special-row {
+      color: #f35959;
+    }
+
+    .el-input.is-disabled .el-input__inner {
+      color: #5a5a5a;
+    }
+  }
+
+  .el-checkbox__input.is-disabled .el-checkbox__inner {
+    background-color: #dbe1ec;
+  }
+
+  .exportExcelloading {
+    position: absolute;
+    z-index: 999;
+    width: 160px;
+    height: 64px;
+    top: 50%;
+    left: 50%;
+    margin-left: -80px;
+    margin-top: -32px;
+    border: 1px solid #d3d4d3;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 0 3px 0 rgba(0, 0, 0, 0.04);
+
+    .el-loading-spinner i,
+    .el-loading-text {
+      color: #666;
+    }
+  }
+}
+
+.x-progress-box {
+  .el-progress-bar {
+    padding-right: 26px;
+    margin-right: -30px;
+  }
+}
+
+.el-dialog__wrapper {
+  .el-dialog__header {
+    height: 42px;
+    padding: 10px 20px;
+    border-bottom: 1px solid #d9d9d9;
+
+    .el-dialog__headerbtn {
+      top: 13px;
+    }
+  }
+
+  .el-dialog__body {
+    padding: 20px;
+  }
+
+  .el-dialog__title {
+    font-size: 15px;
+  }
+
+  &.btnHeader-dialog {
+    .el-dialog__header {
+      height: 48px;
+      padding: 10px 35px 10px 15px;
+
+      .el-dialog__headerbtn {
+        top: 15px;
+        right: 10px;
+      }
+    }
+  }
+}

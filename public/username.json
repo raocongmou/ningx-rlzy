@@ -1,0 +1,35 @@
+{
+  "code" : 1 ,
+  "data" : [
+    {
+      "address" : "" ,
+      "blsUserType" : "" ,
+      "credentialsNum" : "" ,
+      "credentialsType" : "" ,
+      "email" : "yx@yx.com" ,
+      "endValidDate" : null ,
+      "icCode" : "" ,
+      "isValid" : "Y" ,
+      "notes" : "" ,
+      "oid" : "8a98ec9a74c422b80174ce8746da02a0" ,
+      "opTime" : "2020-09-27  15:46:46" ,
+      "opUser" : "ssoadmin" ,
+      "openID" : null ,
+      "orderIndex" : null ,
+      "orgCode" : "914302007790310965" ,
+      "orgCodes" : null ,
+      "orgDept" : "测试报表部门" ,
+      "orgName" : null ,
+      "ssoOrgCompany" : null ,
+      "startValidDate" : null ,
+      "telNum" : "" ,
+      "trueName" : "小张" ,
+      "updpwdTime" : "2021-05-17 14:48:04" ,
+      "userName" : "zptest" ,
+      "userPwd"  : "16d7a4fca7442dda3ad93c9a726597e4" ,
+      "userType" : "COM"
+    }
+  ] ,
+  "message" : "成功" ,
+  "total" : 1
+}

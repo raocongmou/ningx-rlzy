@@ -1,0 +1,15 @@
+.warn-box {
+  & + .warn-box {
+    margin-top: 40px;
+  }
+}
+
+.warn-box__title {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 40px;
+  padding-left: 1em;
+  background: #f4eeee;
+  border-bottom: 1px solid #e6dcdc;
+}

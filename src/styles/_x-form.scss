@@ -1,0 +1,235 @@
+$inputHeigthXmin: 20px;
+$inputHeigthMini: 28px;
+
+/** ========================
+ * x-form--xmin
+ * ------------------------- */
+.x-form--xmin {
+  font-size: 12px;
+
+  .pg-btn-box {
+    padding: 2px 5px;
+    height: $inputHeigthXmin;
+    line-height: $inputHeigthXmin - 4px;
+    font-size: 12px;
+  }
+}
+
+.el-form-item--xmin {
+  margin-bottom: 15px;
+  font-size: 12px;
+  line-height: $inputHeigthXmin - 1px;
+
+  .el-form-item__label {
+    line-height: $inputHeigthXmin - 1px;
+    font-size: 12px;
+  }
+
+  .el-form-item__content {
+    line-height: 1;
+  }
+
+  .el-radio__label {
+    font-size: 12px;
+  }
+}
+
+
+.el-button--xmin {
+  padding: 3px 1em;
+  font-size: 12px;
+}
+
+.el-input--xmin {
+  .el-textarea__inner,
+  .el-input__inner {
+    font-size: 12px;
+    padding: 0 .5em;
+    height: $inputHeigthXmin;
+    line-height: $inputHeigthXmin - 2;
+  }
+
+  .el-input__icon {
+    line-height: $inputHeigthXmin;
+    font-size: 14px;
+    width: 1em;
+  }
+
+  &.is-disabled .el-textarea__inner,
+  &.is-disabled .el-input__inner {
+    color: #999;
+    border-top: 0;
+  }
+}
+
+.el-date-editor--date.el-input--xmin {
+  .el-textarea__inner,
+  .el-input__inner {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+}
+
+/** ========================
+ * x-form--mini
+ * ------------------------- */
+.x-form--mini {
+  .pg-btn-box {
+    padding: 2px 5px;
+    height: $inputHeigthMini;
+    line-height: $inputHeigthMini - 4px;
+    font-size: 12px;
+  }
+
+  .el-textarea__inner {
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+
+  .el-form-item--mini {
+    line-height: $inputHeigthMini - 1px;
+
+    .el-form-item__label {
+      line-height: $inputHeigthMini - 1px;
+    }
+
+    .el-form-item__content {
+      line-height: 1;
+    }
+  }
+}
+
+
+/** ========================
+ * x-form--grid
+ * ------------------------- */
+.x-form--grid {
+  border-left: 1px solid #ccc;
+  border-top: 1px solid #ccc;
+
+  .el-form-item {
+    position: relative;
+    margin-bottom: 0;
+
+    &.is-success .el-input__inner,
+    &.is-success .el-textarea__inner {
+      border-top-color: transparent;
+      border-left-color: transparent;
+      border-right-color: #ccc;
+      border-bottom-color: #ccc;
+    }
+
+    &.is-success .el-input__inner:focus,
+    &.is-success .el-textarea__inner:focus {
+      border-color: $--color-primary;
+    }
+
+    &.is-required {
+      .el-form-item__label {
+        color: #F86666;
+
+        &:before {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .el-textarea__inner,
+  .el-input__inner {
+    border-top-color: transparent;
+    border-left-color: transparent;
+    border-radius: 0;
+
+    &:focus {
+      border-top-color: $--color-primary;
+      border-left-color: $--color-primary;
+    }
+  }
+
+  .el-form-item__label {
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    background-color: #fafafa;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .el-form-item__content {
+    display: flex;
+  }
+
+  .el-form-item__error--inline {
+    position: absolute;
+    top: 0;
+    margin-left: 0.75em;
+    padding: 0.2em 0.75em;
+    white-space: nowrap;
+    background-color: #ffe4d1;
+    border: 1px solid red;
+    border-radius: 3px;
+    z-index: 2;
+
+    &:after,
+    &:before {
+      position: absolute;
+      content: '';
+      top: 3px;
+      left: -10px;
+      font-size: 0;
+      border-color: transparent #ffe4d1 transparent transparent;
+      border-style: solid;
+      border-width: 5px;
+    }
+
+    &:before {
+      margin-top: -1px;
+      left: -12px;
+      border-right-color: red;
+      border-width: 6px;
+    }
+  }
+
+  .pg-btn-box {
+    width: 100%;
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+
+    .el-button--mini {
+      padding: 1px 1.25em !important;
+    }
+  }
+
+  .with-btn-box {
+    position: relative;
+    width: 100%;
+
+    .el-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 4px;
+    }
+
+    .el-button--mini {
+      padding: 1px !important;
+    }
+  }
+}
+
+.x-form--readonly {
+  .el-form-item {
+    &.is-required {
+      .el-form-item__label {
+        // color: #606266 !important;
+        color: #000 !important;
+      }
+    }
+  }
+
+  .el-textarea.is-disabled .el-input__inner,
+  .el-input.is-disabled .el-input__inner {
+    color: #888 !important;
+  }
+}

@@ -1,0 +1,276 @@
+[
+  {
+    "path": "/erp",
+    "name": "Erp",
+    "component": "Layout",
+    "meta": {
+      "title": "企业数据同步",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "ErpPrePrice",
+        "name": "ErpPrePrice",
+        "component": "ErpPrePrice",
+        "meta": {
+          "title": "进出口货物平均单价查询",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ieInvoiceAndBom/exportInvoice",
+        "name": "ExportInvoice",
+        "component": "ExportInvoice",
+        "meta": {
+          "title": "出口发票",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ieInvoiceAndBom/importInvoice",
+        "name": "ImportInvoice",
+        "component": "ImportInvoice",
+        "meta": {
+          "title": "进口发票",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ieInvoiceAndBom/gwtBom",
+        "name": "gwtBom",
+        "component": "gwtBom",
+        "meta": {
+          "title": "BOM导入",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ieInvoiceAndBom/gwtBomReset",
+        "name": "GwtBomReset",
+        "component": "GwtBomReset",
+        "meta": {
+          "title": "BOM重置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "inventory",
+        "name": "inventory",
+        "component": "inventory",
+        "meta": {
+          "title": "库存管理",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EmsHSCodeCheck",
+        "name": "EmsHSCodeCheck",
+        "component": "EmsHSCodeCheck",
+        "meta": {
+          "title": "HS编码检查",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "NptsHSCodeCheck",
+        "name": "NptsHSCodeCheck",
+        "component": "NptsHSCodeCheck",
+        "meta": {
+          "title": "HS编码检查",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "CodCusComplexComparison",
+        "name": "CodCusComplexComparison",
+        "component": "CodCusComplexComparison",
+        "meta": {
+          "title": "商品编码税率差异",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsConsume",
+        "name": "emsConsume",
+        "component": "emsConsume",
+        "meta": {
+          "title": "BOM单耗检查",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/erpMerger",
+    "name": "erpMerger",
+    "component": "Layout",
+    "meta": {
+      "title": "归并关系管理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "erpGoodsTen",
+        "name": "erpGoodsTen",
+        "component": "erpGoodsTen",
+        "meta": {
+          "title": "归并后商品",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "erpGoodsFour",
+        "name": "erpGoodsFour",
+        "component": "erpGoodsFour",
+        "meta": {
+          "title": "四位商品编码",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "erpMergerRea",
+        "name": "erpMergerRea",
+        "component": "erpMergerRea",
+        "meta": {
+          "title": "归并关系",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/erpEnterpriseData",
+    "name": "erpEnterpriseData",
+    "component": "Layout",
+    "meta": {
+      "title": "企业账册数据对接",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "erpEquipment",
+        "name": "erpEquipment",
+        "component": "erpEquipment",
+        "meta": {
+          "title": "企业原始设备",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "erpSemiProduce",
+        "name": "erpSemiProduce",
+        "component": "erpSemiProduce",
+        "meta": {
+          "title": "企业原始半成品",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/erpEntConvert",
+    "name": "erpEntConvert",
+    "component": "Layout",
+    "meta": {
+      "title": "企业数据转换",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "erpCurrConvert",
+        "name": "erpCurrConvert",
+        "component": "erpCurrConvert",
+        "meta": {
+          "title": "币制转换",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "erpNatcdConvert",
+        "name": "erpNatcdConvert",
+        "component": "erpNatcdConvert",
+        "meta": {
+          "title": "国别转换",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "erpUnitcdConvert",
+        "name": "erpUnitcdConvert",
+        "component": "erpUnitcdConvert",
+        "meta": {
+          "title": "单位转换",
+          "icon": "icon-form"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/erpEntConvert",
+    "name": "erpEntConvert",
+    "component": "Layout",
+    "meta": {
+      "title": "企业数据转换",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "erpCurrConvert",
+        "name": "erpCurrConvert",
+        "component": "erpCurrConvert",
+        "meta": {
+          "title": "币制转换",
+          "icon": "icon-form"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/erp",
+    "name": "erp",
+    "component": "Layout",
+    "meta": {
+      "title": "申报要素库",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "erpDeclareElements",
+        "name": "erpDeclareElements",
+        "component": "erpDeclareElements",
+        "meta": {
+          "title": "申报要素库查询",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "erpEntUnit",
+        "name": "erpEntUnit",
+        "component": "erpEntUnit",
+        "meta": {
+          "title": "企业单位管理",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "erpEntCurr",
+        "name": "erpEntCurr",
+        "component": "erpEntCurr",
+        "meta": {
+          "title": "企业币制转换",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "ErpPreDecMessage",
+        "name": "ErpPreDecMessage",
+        "component": "ErpPreDecMessage",
+        "meta": {
+          "title": "往来户基础信息",
+          "icon": "icon-form"
+        }
+      }
+
+    ]
+  }
+]

@@ -1,0 +1,418 @@
+[
+  {
+    "path": "/",
+    "component": "Layout",
+    "redirect": "/dashboard",
+    "hidden": true,
+    "children": [
+      {
+        "path": "main",
+        "name": "main",
+        "component": "IframePage",
+        "redirect": "/dashboard",
+        "meta": {
+          "title": "首页",
+          "affix": true,
+          "icon": "dashboard",
+          "noCache": true,
+          "query": "views/admin/main/index.html"
+        }
+      },
+      {
+        "path": "dashboard",
+        "name": "Dashboard",
+        "component": "Dashboard",
+        "meta": {
+          "title": "首页",
+          "affix": true,
+          "icon": "dashboard",
+          "noCache": false
+        }
+      },
+      {
+        "path": "bls-web-page",
+        "name": "BlsWebPage",
+        "component": "BlsWebPage"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "hidden": true,
+    "component": "Layout",
+    "children": [
+      {
+        "path": "/entryForBls",
+        "name": "IFRAME-BLS-entryForBls",
+        "component": "IframePage",
+        "meta": {
+          "title": "报关单详情",
+          "query": "entryForBls?readonly=true"
+        }
+      },
+      {
+        "path": "/rep/exceptionEntry/ExceptionEntryDetail",
+        "name": "ExceptionEntryDetail",
+        "component": "ExceptionEntryDetail",
+        "meta": {
+          "title": "异常报关单详情",
+          "icon": "form"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/functions",
+    "hidden": true,
+    "name": "Functions",
+    "component": "Functions",
+    "meta": {
+      "title": "返回",
+      "icon": "dashboard",
+      "noCache": true
+    }
+  },
+  {
+    "path": "/inv",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "invPage",
+        "name": "IFRAME-BLS-invPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "核注清单",
+          "icon": "dashboard",
+          "query": "views/inv/bondInvtBsc/add.html?optype=view"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/accountBook",
+    "name": "accountBook",
+    "component": "Layout",
+    "hidden": true,
+    "meta": {
+      "title": "账册进出口通关",
+      "icon": "form"
+    },
+    "children": [
+      {
+        "path": "imgCollect",
+        "name": "imgCollect",
+        "component": "imgCollect",
+        "meta": {
+          "title": "料号汇总情况表"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "entryAssociative",
+        "name": "entryAssociative",
+        "component": "entryAssociative",
+        "meta": {
+          "title": "报关单关联编号"
+        }
+      },
+      {
+        "path": "entryInvoiceOrder",
+        "name": "entryInvoiceOrder",
+        "component": "entryInvoiceOrder",
+        "meta": {
+          "title": "报关单关联订单号发票号"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/entry",
+    "hidden": true,
+    "component": "Layout",
+    "meta": {
+      "title": "报关单",
+      "icon": "form"
+    },
+    "children": [
+      {
+        "path": "EntryInfo",
+        "name": "EntryInfo",
+        "component": "EntryInfo",
+        "meta": {
+          "title": "报关单详情",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "EntryResumeInfo",
+        "name": "EntryResumeInfo",
+        "component": "EntryResumeInfo",
+        "meta": {
+          "title": "进口概要详情",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "EntryView",
+        "name": "EntryView",
+        "component": "EntryView",
+        "meta": {
+          "title": "报关单查阅",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "EntryLog",
+        "name": "EntryLog",
+        "component": "EntryLog",
+        "meta": {
+          "title": "报关单日志",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "EntrySignList",
+        "name": "EntrySignList",
+        "component": "EntrySignList",
+        "meta": {
+          "title": "报关员信息",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "printView",
+        "name": "printView",
+        "component": "printView",
+        "meta": {
+          "title": "打印预览",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "printResumeView",
+        "name": "printResumeView",
+        "component": "printResumeView",
+        "meta": {
+          "title": "概要申报打印预览",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "PackingList",
+        "name": "PackingList",
+        "component": "PackingList",
+        "meta": {
+          "title": "箱单",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "EntrySync",
+        "name": "EntrySync",
+        "component": "EntrySync",
+        "meta": {
+          "title": "报关单-同步",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "ExportServiceEdit",
+        "name": "ExportServiceEdit",
+        "component": "ExportServiceEdit",
+        "meta": {
+          "title": "进出口服务编辑",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "ExportServiceView",
+        "name": "ExportServiceView",
+        "component": "ExportServiceView",
+        "meta": {
+          "title": "进出口服务查阅",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "ExportServiceCopy",
+        "name": "ExportServiceCopy",
+        "component": "ExportServiceCopy",
+        "meta": {
+          "title": "进出口服务复制",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "ExportServicePrint",
+        "name": "ExportServicePrint",
+        "component": "ExportServicePrint",
+        "meta": {
+          "title": "进出口服务打印",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "LadingShipEdit",
+        "name": "LadingShipEdit",
+        "component": "LadingShipEdit",
+        "meta": {
+          "title": "海运舱单编辑",
+          "icon": "form"
+        }
+      },
+      {
+        "path": "EntryHeadCusTaxWarning",
+        "name": "EntryHeadCusTaxWarning",
+        "component": "EntryHeadCusTaxWarning",
+        "meta": {
+          "title": "征税预警",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/crrc",
+    "component": "Layout",
+    "hidden": true,
+    "meta": {
+      "title": "中车",
+      "icon": "form"
+    },
+    "children": [
+      {
+        "path": "PurchaseRequisitionsExport/DetailPage",
+        "name": "PurchaseRequisitionsExportDetailPage",
+        "component": "PurchaseRequisitionsExportDetailPage",
+        "meta": {
+          "title": "出口报关申请单详情"
+        }
+      },
+      {
+        "path": "PurchaseRequisitionsImport/DetailPage",
+        "name": "PurchaseRequisitionsImportDetailPage",
+        "component": "PurchaseRequisitionsImportDetailPage",
+        "meta": {
+          "title": "进口报关申请单详情"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/zc",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "zcPage",
+        "name": "IFRAME-BLS-zcPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "进口报关申请单",
+          "icon": "dashboard",
+          "query": "/views/zhongche/copdecdclin/edit.html?optype=view"
+        }
+      },
+      {
+        "path": "copdecdclin/list",
+        "name": "IFRAME-BLS-zcPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "进口报关申请",
+          "icon": "dashboard",
+          "query": "/views/zhongche/copdecdclin/list.html"
+        }
+      },
+      {
+        "path": "zcOPage",
+        "name": "IFRAME-BLS-zcPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "出口报关申请单",
+          "icon": "dashboard",
+          "query": "/views/zhongche/copdecdclOut/edit.html?optype=view"
+        }
+      },
+      {
+        "path": "copdecdclOut/list",
+        "name": "IFRAME-BLS-zcPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "出口报关申请",
+          "icon": "dashboard",
+          "query": "/views/zhongche/copdecdclOut/list.html"
+        }
+      },
+      {
+        "path": "purchaseorder/list",
+        "name": "IFRAME-BLS-zcPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "进口订单维护",
+          "icon": "dashboard",
+          "query": "/views/zhongche/purchaseorder/list.html"
+        }
+      },
+      {
+        "path": "saleorder/list",
+        "name": "IFRAME-BLS-zcPage",
+        "component": "IframePage",
+        "meta": {
+          "title": "出口订单维护",
+          "icon": "dashboard",
+          "query": "/views/zhongche/saleorder/list.html"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/zhongche",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "feeApply/edit",
+        "name": "IFRAME-BLS-feeApply-edit",
+        "component": "IframePage",
+        "meta": {
+          "title": "货代费用申请单",
+          "icon": "dashboard",
+          "query": "/views/zhongche/fee/apply/edit.html?optype=view"
+        }
+      },
+      {
+        "path": "feePrice/edit",
+        "name": "IFRAME-BLS-feePrice-edit",
+        "component": "IframePage",
+        "meta": {
+          "title": "价格单",
+          "icon": "dashboard",
+          "query": "/views/zhongche/fee/price/edit.html?optype=view"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/sas/reviewMan",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "ReviewViewDocs",
+        "name": "ReviewViewDocs",
+        "component": "ReviewViewDocs",
+        "meta": {
+          "title": "单证资料",
+          "icon": "dashboard"
+        }
+      }
+    ]
+  }
+]

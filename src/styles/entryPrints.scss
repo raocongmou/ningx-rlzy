@@ -1,0 +1,494 @@
+@import "var-print";
+@import "./bootstrap/functions";
+@import "./bootstrap/variables";
+@import "./bootstrap/mixins";
+@import "./bootstrap/root";
+@import "./bootstrap/reboot";
+
+@import "./bootstrap/type";
+@import "./bootstrap/images";
+@import "./bootstrap/utilities";
+
+.customs-logo {
+  display: inline-block;
+  width: 2em;
+  height: 2em;
+  // background: url(../assets/img/china-customs-logo.png) no-repeat;
+  background-size: 100%;
+}
+
+.print-wrapper {
+  position: relative;
+  margin: 0 auto;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+.print-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0 15px;
+  height: $header-height;
+  color: $header-color;
+  background-color: $header-bg;
+}
+
+.print-main {
+  padding-top: $header-height + 10;
+  height: 100%;
+}
+
+.print-content {
+  height: 100%;
+  overflow-y: auto;
+  background-color: #fff;
+}
+
+.print-title-bar {
+  padding: 20px 0;
+
+  .tool-item, .action-item {
+    padding: 0 10px;
+    line-height: 34px;
+    font-size: 30px;
+    vertical-align: middle;
+  }
+
+  .tit {
+    display: inline-block;
+    margin: 0 1em;
+    line-height: 36px;
+    font-size: 18px;
+    font-weight: bold;
+    vertical-align: middle;
+  }
+}
+
+/**
+ * print-page
+ */
+.print-page {
+  position: relative;
+  margin: 30px auto 30px;
+  padding: $page-margin $page-margin 0;
+  width: 210mm;
+  height: 297mm;
+  line-height: 1.2;
+  color: #000;
+  font-size: $font-text-size;
+  font-family: $font-text;
+  background: #fff;
+  background-size: 100%;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+  overflow: visible;
+
+  & + .print-page {
+    page-break-before: always;
+  }
+}
+
+.print-page--horizontal {
+  width: 297mm;
+  height: 210mm;
+}
+
+.print-text-tit {
+  line-height: $title-line-height;
+  font-weight: bold;
+  font-size: $font-title-size;
+  font-family: $font-title;
+}
+
+.print-text-tit-txt {
+  padding-left: 0.5em;
+  line-height: $title-line-height;
+  font-weight: 100;
+  font-size: $font-title-size;
+  font-family: $font-text;
+}
+
+.print-page-title {
+  font-weight: 700;
+  font-size: 18pt;
+  text-align: center;
+  font-family: $font-title;
+}
+
+.print-table__row {
+  > td > .txt:before {
+    display: inline-block;
+    content: '';
+  }
+}
+
+.print-page-expand-box {
+  position: relative;
+
+  > .customs-logo,
+  > .logo-box,
+  > .code-box {
+    position: absolute;
+    top: 0;
+  }
+
+  > .customs-logo,
+  > .logo-box {
+    left: 0;
+  }
+
+  > .code-box {
+    right: 0;
+  }
+
+  .bar-code {
+    display: inline-block;
+    margin-right: 1.5mm;
+    vertical-align: top;
+    text-align: center;
+
+    > .cod {
+      display: block;
+    }
+
+    > .cod > img {
+      display: block;
+      width: 66mm;
+      height: 6mm;
+    }
+
+    > .txt {
+      display: block;
+      font-size: 16px;
+      letter-spacing: 0.1em;
+    }
+  }
+
+  .customs-logo,
+  .qr-code {
+    width: 13mm;
+    height: 13mm;
+  }
+}
+
+/**
+ * 单元格文本样式
+ */
+.print-cell-text {
+  margin: 0;
+  padding: 0.5mm 0 0.5mm 0.5em;
+
+  > dt {
+    white-space: nowrap;
+    font-size: 0;
+
+    > span {
+      display: inline-block;
+      vertical-align: middle;
+    }
+  }
+
+  > dd {
+    margin: 0;
+    height: 1.15em;
+    line-height: 1.15em;
+    //min-height: 1.15em;
+  }
+
+  &.inline {
+    font-size: 0;
+
+    > dt, > dd {
+      padding-left: 0.5em;
+      display: inline-block;
+      font-size: $font-text-size;
+      vertical-align: middle;
+    }
+
+    > dt {
+      white-space: nowrap;
+
+      > span {
+        display: inline;
+        line-height: initial;
+      }
+    }
+
+    > dd {
+      padding-left: 0;
+      white-space: nowrap;
+    }
+  }
+}
+
+/**
+ * print-table
+ */
+.print-table {
+  table-layout: fixed;
+  display: table;
+  margin: 0;
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #000;
+  > .tr {
+    display: table-row;
+  }
+
+  td, th, .td {
+    display: table-cell;
+    padding: 0;
+    line-height: 1.2;
+    border: 1px solid #000;
+    font-size: 8pt;
+    word-break: break-all;
+    word-wrap: break-word;
+  }
+  tr.noBorder,tr.noBorder td {
+    border: none!important;
+  }
+  .print-page-title {
+    font-size: 18pt;
+  }
+  & + .print-table {
+    border-top-width: 0;
+
+    td, th, .td {
+      border-top-width: 0
+    }
+  }
+}
+.print-table.fontW {
+  td, th, .td {
+    line-height: 1.5;
+    font-size: 10pt;
+  }
+}
+.print-table--list {
+  border-collapse: separate; // 修正导出pdf时边框虚线显示不正确的bug
+  border-spacing: 0;
+
+  th {
+    padding-top: 0.6mm;
+    padding-bottom: 0.6mm;
+    line-height: $title-line-height;
+    //font-weight: 100;
+    text-align: center;
+    font-family: $font-title;
+    font-size: $font-title-size;
+  }
+
+  td, th {
+    line-height: 3.7mm;
+    border: none;
+    border-bottom: 1px #000 solid;
+
+    &:first-child {
+      padding-left: 0.5em;
+    }
+  }
+
+  > tbody {
+    td {
+      vertical-align: top;
+      border-bottom: 1px #000 dashed;
+    }
+
+    tr:first-child td {
+      padding-top: 1mm;
+    }
+
+    tr:last-child td {
+      padding-bottom: 1mm;
+      border-bottom: none;
+    }
+  }
+}
+
+.print-table--md {
+  td, .td {
+    padding-top: 0.25em;
+    padding-bottom: 0.25em;
+  }
+}
+
+.print-table-noborder {
+  border-color: transparent !important;
+
+  .print-table, table, td, th, .td {
+    border-color: transparent !important;
+  }
+}
+
+.print-table--th-center {
+  th {
+    text-align: center;
+  }
+}
+
+.print-table--td-center {
+  td {
+    text-align: center;
+  }
+}
+
+.print-table--text-center {
+  th, td {
+    text-align: center;
+  }
+}
+
+.print-table--container-list {
+  display: inline-table;
+  width: auto;
+  border-left: 0;
+  border-right: 0;
+
+  td, th {
+    padding: 0.25em 2em 0.25em 0;
+    border: none;
+    white-space: nowrap;
+  }
+
+  th {
+    padding-top: .5em;
+    text-decoration: underline;
+  }
+}
+
+// 套打
+.print-undress {
+  .print-page-title, .print-text-tit, .print-table th {
+    visibility: hidden;
+  }
+
+  .print-table, table, td, th, .td {
+    border-color: transparent !important;
+  }
+}
+
+//只读模式，不限制高度
+.print-readonly {
+  height: auto !important;
+  padding-bottom: $page-margin;
+}
+
+@media print {
+  .print-page {
+    margin: 0;
+    height: 297mm - $page-margin;
+    box-shadow: none;
+  }
+
+  .print-page--horizontal {
+    width: 297mm !important;
+    height: 209mm !important;
+  }
+  .list-inline-item {
+    white-space: nowrap;
+    margin-right: 0.5em;
+  }
+  .landscape .print-table--list {
+    width: 100.4%;
+  }
+  .portrait .print-table--list {
+    width: 100.6%;
+  }
+}
+
+/*
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+*/
+
+/** ============lodop-print================ */
+.lodop-print-page {
+  margin: 20px auto;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+
+.lodop-print-page__body + .lodop-print-page__body {
+  page-break-before: always;
+}
+
+.lodop-print-page--page-manifest {
+  .top-title {
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 5px;
+  }
+
+  table p {
+    margin-bottom: 0;
+    line-height: 5mm;
+  }
+}
+
+.lodop-print-page--page-container-info {
+  .top-title {
+    text-align: center !important;
+    font-size: 18px !important;
+    padding-bottom: 5px !important;
+  }
+
+  table {
+    width: 100%;
+  }
+
+  table, td, th {
+    border: 1px solid #000 !important;
+  }
+}
+
+.lodop-print-page--bonded-check-list {
+  font-size: 12px;
+  line-height: 1.45;
+
+  table {
+    border-collapse: collapse;
+    border-style: double;
+    border-width: 3px;
+    border-color: black;
+  }
+
+  table th,
+  table td {
+    padding: 0.25em 0.5em;
+  }
+}
+
+.print-page--lodop {
+  margin: 0;
+  padding: 0 !important;
+  width: 100%;
+  height: auto;
+  box-shadow: none;
+  background: none;
+
+
+  &.print-page--horizontal {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .print-table {
+    td, .td {
+      vertical-align: top;
+    }
+  }
+}
+
+.print-wrapper--lodop-print {
+  height: 100vh;
+
+  .print-header {
+    height: 76px;
+  }
+
+  .print-main {
+    padding-top: 86px;
+  }
+}

@@ -1,0 +1,79 @@
+.side-menu {
+  .el-submenu__title i {
+    color: #fff;
+  }
+
+  > .menu-wrapper > .el-submenu > .el-menu {
+    border: 1px solid rgba(127, 200, 255, .2) !important;
+  }
+
+  > .menu-wrapper > a > .el-menu-item,
+  > .menu-wrapper > .el-submenu > .el-submenu__title {
+    background-color: #0d82f6 !important;
+  }
+}
+
+.side-menu-submenu {
+  .el-submenu__title i {
+    color: #fff;
+  }
+}
+
+.navbar {
+  background-image: url('../assets/theme-bls/img/header_bg.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-bottom: none !important;
+}
+
+.sidebar-container {
+  background-image: url('../assets/theme-bls/img/menu_bg.png');
+  background-repeat: repeat-x;
+  background-size: 1px 100%;
+}
+
+
+.navbar .app-breadcrumb {
+  .el-breadcrumb__separator,
+  .el-breadcrumb__inner > a {
+    color: rgba(255, 255, 255, .3);
+    &:hover {
+      color: #fff;
+    }
+  }
+  .no-redirect {
+    color: #97a8be;
+  }
+}
+.app-wrapper {
+  .formBox,
+  .el-card.is-always-shadow {
+    border-color: #d9d9d9;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 0 3px 0 rgba(0, 0, 0, 0.04);
+  }
+
+  .app-main {
+    .el-table__body .special-row {
+      color: #f35959;
+    }
+    .el-input.is-disabled .el-input__inner {
+      color: #5a5a5a;
+    }
+  }
+  .el-checkbox__input.is-disabled .el-checkbox__inner {
+    background-color: #dbe1ec;
+  }
+  .exportExcelloading {
+    border: 1px solid #d3d4d3;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 0 3px 0 rgba(0, 0, 0, 0.04);
+    .el-loading-spinner i, .el-loading-text{
+      color: #666;
+    }
+  }
+}
+
+.el-dialog__wrapper {
+  .el-dialog__header {
+    border-bottom-color: #d9d9d9;
+  }
+}

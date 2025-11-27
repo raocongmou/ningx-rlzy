@@ -1,0 +1,155 @@
+{
+  "path": "/crrc",
+  "component": "Layout",
+  "name": "crrc",
+  "meta": {
+    "title": "中车",
+    "icon": "icon-folder"
+  },
+  "children": [
+    {
+      "path": "pre-classify",
+      "name": "preClassify",
+      "component": "PreClassify",
+      "meta": {
+        "title": "商品预归类",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "PreClassifyElementsAdded",
+      "name": "PreClassifyElementsAdded",
+      "component": "PreClassifyElementsAdded",
+      "meta": {
+        "title": "申报要素补充(商品预归类)",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "PreClassifyCheck",
+      "name": "PreClassifyCheck",
+      "component": "PreClassifyCheck",
+      "meta": {
+        "title": "预归类校对(商品预归类)",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "ent-bill-manager",
+      "name": "EntBillManager",
+      "component": "EntBillManager",
+      "meta": {
+        "title": "企业单证管理",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "PurchaseRequisitions",
+      "name": "PurchaseRequisitions",
+      "component": "PurchaseRequisitions",
+      "meta": {
+        "title": "出口报关申请单列表",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "accountBook/importGoodsZc",
+      "name": "zcEmsImportGoods",
+      "component": "zcEmsImportGoods",
+      "meta": {
+        "title": "账册进口资料",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "accountBook/exportGoodsZc",
+      "name": "zcEmsExportGoods",
+      "component": "zcEmsExportGoods",
+      "meta": {
+        "title": "账册出口资料",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "gernalTrade/emsImport",
+      "name": "zcGTemsImport",
+      "component": "zcGTemsImport",
+      "meta": {
+        "title": "账册进口资料一般贸易",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "gernalTrade/emsExport",
+      "name": "zcGTemsExport",
+      "component": "zcGTemsExport",
+      "meta": {
+        "title": "账册出口资料一般贸易",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "handBook/importGoods",
+      "name": "zcNptsImportGoods",
+      "component": "zcNptsImportGoods",
+      "meta": {
+        "title": "手册进口资料",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "handBook/exportGoods",
+      "name": "zcNptsExportGoods",
+      "component": "zcNptsExportGoods",
+      "meta": {
+        "title": "手册出口资料",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "gernalTrade/nptsImport",
+      "name": "zcGTnptsImport",
+      "component": "zcGTnptsImport",
+      "meta": {
+        "title": "手册进口资料一般贸易",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "gernalTrade/nptsExport",
+      "name": "zcGTnptsExport",
+      "component": "zcGTnptsExport",
+      "meta": {
+        "title": "手册出口资料一般贸易",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "/rep/exceptionEntry/ExceptionEntryList",
+      "name": "ExceptionEntryList",
+      "component": "ExceptionEntryList",
+      "meta": {
+        "title": "异常报关单",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "sasNxHead",
+      "name": "sasNxHead",
+      "component": "sasNxHead",
+      "meta": {
+        "title": "内销申请",
+        "icon": "icon-table"
+      }
+    },
+    {
+      "path": "/sas/SasInvoice",
+      "name": "SasInvoice",
+      "component": "SasInvoice",
+      "meta": {
+        "title": "开票系统对接",
+        "icon": "icon-table"
+      }
+    }
+  ]
+}

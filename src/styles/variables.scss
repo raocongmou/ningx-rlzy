@@ -1,0 +1,84 @@
+/** =========
+ * element-ui变量
+ */
+/* theme color */
+$--color-primary: #2980b9;
+$--color-success: #35AC8C;
+$--color-warning: #DD9935;
+$--color-danger: #E24B59;
+$--color-info: #909399;
+
+$--button-font-weight: 400;
+
+$--border-color-light: #dfe4ed;
+$--border-color-lighter: #e6ebf5;
+
+$--table-border: 1px solid #ddd;
+$--card-border-color: #ddd;
+$--card-padding: 15px;
+
+/** =========
+ * 自定义变量
+ */
+$publicStatic: '/static';
+// base color
+$blue:#324157;
+$light-blue:#3A71A8;
+$red:#C03639;
+$pink: #E65D6E;
+$green: #30B08F;
+$tiffany: #4AB7BD;
+$yellow:#FEC171;
+$panGreen: #30B08F;
+
+// box
+$boxShadow: 0 20px 20px 0 rgba(116, 71, 78, 0.06);
+
+// header
+$headerBg: #06407A;
+$headerBd: #06407A;
+$headerColor: #fff;
+$headerHeight: 64px;
+
+// sidebar
+$sidebarBg: #06407A;
+$sideBarWidth: 180px;
+
+$menuItemHeight: 36px;
+$menuItemFontSize: 14px;
+$menuBg:#06407A;
+$menuHover:rgba(255,255,255,.2);
+$menuTitleBg: #0d82f6;
+$menuText:#fff;
+$menuActiveText:#F7D573;
+
+$subMenuBg:rgba(255,255,255,.1);
+$subMenuHover:rgba(255,255,255,.2);
+$subMenuActiveText:#F7D573; // https://github.com/ElemeFE/element/issues/12951
+
+// tags-view
+$tagsViewItemActiveBg: #42b983;
+$tagsViewItemActiveBd: #42b983;
+$tagsViewItemActiveColor: #fff;
+
+// footer
+$appFooterBg: #fff;
+// $appFooterBd: #e7eaec;
+$appFooterBd: #409eff;
+$appFooterColor: #676a6c; 
+
+@import "./var-theme-zc";
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  theme: $--color-primary;
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+}

@@ -1,0 +1,91 @@
+{
+  "path": "/hrm",
+  "component": "Layout",
+  "name": "hrm",
+  "meta": {
+    "title": "人事管理",
+    "icon": "icon-employee"
+  },
+  "children": [
+    {
+      "path": "company",
+      "name": "Company",
+      "component": "Company",
+      "meta": {
+        "title": "公司资料"
+      }
+    },
+    {
+      "path": "department",
+      "name": "Department",
+      "component": "Department",
+      "meta": {
+        "title": "部门管理"
+      }
+    },
+    {
+      "path": "user",
+      "name": "User",
+      "component": "User",
+      "meta": {
+        "title": "用户管理"
+      }
+    },
+    {
+      "path": "role",
+      "name": "Role",
+      "component": "Role",
+      "meta": {
+        "title": "角色管理"
+      }
+    },
+    {
+      "path": "permission",
+      "name": "Permission",
+      "component": "Permission",
+      "meta": {
+        "title": "权限管理"
+      }
+    },
+    {
+      "path": "auditControl",
+      "name": "AuditControl",
+      "component": "AuditControl",
+      "meta": {
+        "title": "审批设置"
+      }
+    },
+    {
+      "path": "auditTask",
+      "name": "AuditTask",
+      "component": "AuditTask",
+      "meta": {
+        "title": "审批记录"
+      }
+    },
+    {
+      "path": "userGzVoucher",
+      "name": "UserGzVoucher",
+      "component": "UserGzVoucher",
+      "meta": {
+        "title": "员工工资单"
+      }
+    },
+    {
+      "path": "userLockControl",
+      "name": "UserLockControl",
+      "component": "UserLockControl",
+      "meta": {
+        "title": "登录解锁"
+      }
+    },
+    {
+      "path": "news",
+      "name": "News",
+      "component": "News",
+      "meta": {
+        "title": "消息发布"
+      }
+    }
+  ]
+}

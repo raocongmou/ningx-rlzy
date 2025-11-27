@@ -1,0 +1,15 @@
+{
+  "code" : 1 ,
+  "data" : [
+    {
+      "dclSum" : 8 ,
+      "dept" : "测试报表部门" ,
+      "entrySum" : 0 ,
+      "orderSum" : 1 ,
+      "rank" : 1 ,
+      "total" : 1
+    }
+  ] ,
+  "message" : "成功" ,
+  "total" : 1
+}

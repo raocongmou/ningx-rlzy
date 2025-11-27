@@ -1,0 +1,93 @@
+[
+  {
+    "path": "/zcAta",
+    "component": "Layout",
+    "meta": {
+      "title": "ATA单证册管理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "AtaApply",
+        "name": "AtaApply",
+        "component": "AtaApply",
+        "meta": {
+          "title": "出境单证册申请表申请",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "AtaApplySetting",
+        "name": "AtaApplySetting",
+        "component": "AtaApplySetting",
+        "meta": {
+          "title": "出境单证册申请表默认值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "AtaLetter",
+        "name": "AtaLetter",
+        "component": "AtaLetter",
+        "meta": {
+          "title": "出境单证册保函开具申请",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "AtaCome",
+        "name": "AtaCome",
+        "component": "AtaCome",
+        "meta": {
+          "title": "进境单证册备案申请",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "AtaAllCountry",
+        "name": "AtaAllCountry",
+        "component": "AtaAllCountry",
+        "meta": {
+          "title": "ATA单证册实施国家查询",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "AtaWarning",
+        "name": "AtaWarning",
+        "component": "AtaWarning",
+        "meta": {
+          "title": "ATA单证册管理预警提示",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "TempExportGoods",
+        "name": "TempExportGoods",
+        "component": "TempExportGoods",
+        "meta": {
+          "title": "暂时出境货物查询统计",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "TempImportGoods",
+        "name": "TempImportGoods",
+        "component": "TempImportGoods",
+        "meta": {
+          "title": "暂时进境货物查询统计",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "LetterAccount",
+        "name": "LetterAccount",
+        "component": "LetterAccount",
+        "meta": {
+          "title": "出境单证册保函台账",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  }
+]

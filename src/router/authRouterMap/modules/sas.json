@@ -1,0 +1,240 @@
+[
+  {
+    "path": "/sas/reviewMan",
+    "component": "Layout",
+    "name": "reviewBill",
+    "meta": {
+      "title": "单证复核",
+      "icon": "icon-form"
+    },
+    "children": [
+      {
+        "path": "reviewSetting",
+        "name": "reviewSetting",
+        "component": "reviewSetting",
+        "meta": {
+          "title": "复核类型设定",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "reviewFlowSetting",
+        "name": "reviewFlowSetting",
+        "component": "reviewFlowSetting",
+        "meta": {
+          "title": "复核流程设定",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "reviewFlow",
+        "name": "ReviewFlow",
+        "component": "ReviewFlow",
+        "meta": {
+          "title": "单证复核",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/sas",
+    "component": "Layout",
+    "meta": {
+      "title": "加工贸易",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "nptsInvoiceF",
+        "name": "nptsInvoiceF",
+        "component": "nptsInvoiceF",
+        "meta": {
+          "title": "外发加工发货单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsInvoiceS",
+        "name": "nptsInvoiceS",
+        "component": "nptsInvoiceS",
+        "meta": {
+          "title": "外发加工收货单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsInvoiceF",
+        "name": "emsInvoiceF",
+        "component": "emsInvoiceF",
+        "meta": {
+          "title": "外发加工发货单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsInvoiceS",
+        "name": "emsInvoiceS",
+        "component": "emsInvoiceS",
+        "meta": {
+          "title": "外发加工收货单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsApply",
+        "name": "nptsApply",
+        "component": "nptsApply",
+        "meta": {
+          "title": "外发加工申请表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsApply",
+        "name": "emsApply",
+        "component": "emsApply",
+        "meta": {
+          "title": "外发加工申请表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "declShipmentInfo/shipmentDataCleaning",
+        "name": "ShipmentDataCleaning",
+        "component": "ShipmentDataCleaning",
+        "meta": {
+          "title": "出货数据清洗",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "declShipmentInfo/shipmentDataSplit",
+        "name": "ShipmentDataSplit",
+        "component": "ShipmentDataSplit",
+        "meta": {
+          "title": "出货数据分拆",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "packingList",
+        "name": "packingList",
+        "component": "packingList",
+        "meta": {
+          "title": "装箱单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "commercialInvoice",
+        "name": "commercialInvoice",
+        "component": "commercialInvoice",
+        "meta": {
+          "title": "发票",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EmsGoodsVersions",
+        "name": "EmsGoodsVersions",
+        "component": "EmsGoodsVersions",
+        "meta": {
+          "title": "出货版本设定",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "NptsGoodsVersions",
+        "name": "NptsGoodsVersions",
+        "component": "NptsGoodsVersions",
+        "meta": {
+          "title": "出货版本设定",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "FreightTrack",
+        "name": "FreightTrack",
+        "component": "FreightTrack",
+        "meta": {
+          "title": "一般贸易进口货物发运动态维护",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "FreightTrackExport",
+        "name": "FreightTrackExport",
+        "component": "FreightTrackExport",
+        "meta": {
+          "title": "一般贸易出口货物发运动态维护",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/sas/aeoCertification",
+    "component": "Layout",
+    "meta": {
+      "title": "AEO高级认证",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "ems/aeoImgDetail",
+        "name": "EmsAeoImgDetail",
+        "component": "EmsAeoImgDetail",
+        "meta": {
+          "title": "进出材料明细",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "ems/aeoStock",
+        "name": "EmsAeoStock",
+        "component": "EmsAeoStock",
+        "meta": {
+          "title": "出入库单据",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "ems/aeoStockQuery",
+        "name": "EmsAeoStockQuery",
+        "component": "EmsAeoStockQuery",
+        "meta": {
+          "title": "核注清单关联出入库",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "npts/aeoImgDetail",
+        "name": "NptsAeoImgDetail",
+        "component": "NptsAeoImgDetail",
+        "meta": {
+          "title": "进出材料明细",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "npts/aeoStock",
+        "name": "NptsAeoStock",
+        "component": "NptsAeoStock",
+        "meta": {
+          "title": "出入库单据",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "npts/aeoStockQuery",
+        "name": "NptsAeoStockQuery",
+        "component": "NptsAeoStockQuery",
+        "meta": {
+          "title": "核注清单关联出入库",
+          "icon": "icon-form"
+        }
+      }
+    ]
+  }
+]

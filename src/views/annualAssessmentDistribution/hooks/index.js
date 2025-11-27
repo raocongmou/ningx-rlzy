@@ -1,0 +1,36 @@
+export default function(that, item_item, itemRes){
+      that.baseDetail.bonus = item_item.bonus;
+      that.baseDetail.bonusPay = item_item.bonusPay;
+      that.baseDetail.bonusRemain = item_item.bonusRemain;
+      that.baseDetail.bounsPaid = item_item.bounsPaid;
+      that.baseDetail.deptId = item_item.deptId;
+      that.baseDetail.deptName = item_item.deptName;
+      that.baseDetail.docEntry = item_item.docEntry;
+      that.baseDetail.employeeCode = item_item.employeeCode;
+      that.baseDetail.employeeId = item_item.employeeId;
+      that.baseDetail.employeeName = item_item.employeeName;
+      that.baseDetail.factor = item_item.factor;
+      that.baseDetail.factorAdvance = item_item.factorAdvance;
+      that.baseDetail.id = item_item.id;
+      that.baseDetail.increaseAmount = item_item.increaseAmount;
+      that.baseDetail.lastIncome = item_item.lastIncome;
+      that.baseDetail.monthBonusBase = item_item.monthBonusBase;
+      that.baseDetail.post = item_item.post;
+      that.baseDetail.remark = item_item.remark;
+      that.baseDetail.rewardMoney = item_item.rewardMoney;
+      that.baseDetail.salaryAdjustDate = item_item.salaryAdjustDate;
+      that.baseDetail.salaryPaid = item_item.salaryPaid;
+      that.baseDetail.salaryUnpaid = item_item.salaryUnpaid;
+      that.baseDetail.scalePercent = item_item.scalePercent;
+      that.baseDetail.score = item_item.score;
+      that.baseDetail.serialNo = item_item.serialNo;
+      that.baseDetail.thisIncome = item_item.thisIncome;
+      that.baseDetail.type1 = item_item.type1;
+      that.baseDetail.year1 = item_item.year1;
+      that.baseDetail.yearBounsBase = item_item.yearBounsBase;
+      that.baseDetail.yearEndBonus = item_item.yearEndBonus;
+      that.baseDetail.yearlyBonus = item_item.yearlyBonus;
+      that.baseDetail.yearlySalary = item_item.yearlySalary = 0;
+      let newDetail = Object.assign({}, that.baseDetail);
+      that.infoForm[itemRes].push(newDetail);
+}

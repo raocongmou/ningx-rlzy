@@ -1,0 +1,285 @@
+[
+  {
+    "path": "/rep",
+    "name": "rep",
+    "component": "Layout",
+    "meta": {
+      "title": "手册报表打印",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "CargoKPI",
+        "name": "CargoKPI",
+        "component": "CargoKPI",
+        "meta": {
+          "title": "进出口资料货代退单情况",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "CopDecDclKPI",
+        "name": "CopDecDclKPI",
+        "component": "CopDecDclKPI",
+        "meta": {
+          "title": "进出口报关申请退单情况",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EntryHeadCheckCus",
+        "name": "EntryHeadCheckCus",
+        "component": "EntryHeadCheckCus",
+        "meta": {
+          "title": "货代报关行查验查获原因",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsImgExecution",
+        "name": "nptsImgExecution",
+        "component": "nptsImgExecution",
+        "meta": {
+          "title": "料件执行情况表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsExgExecution",
+        "name": "nptsExgExecution",
+        "component": "nptsExgExecution",
+        "meta": {
+          "title": "成品执行情况表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "repNptsBalance",
+        "name": "RepNptsBalance",
+        "component": "RepNptsBalance",
+        "meta": {
+          "title": "手册平衡表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "repInvEntryComparisonCheck",
+        "name": "RepInvEntryComparisonCheck",
+        "component": "RepInvEntryComparisonCheck",
+        "meta": {
+          "title": "清单报关单比对检查",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "repGeneralTrade",
+        "name": "RepGeneralTrade",
+        "component": "RepGeneralTrade",
+        "meta": {
+          "title": "一般贸易执行情况表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsExecutionSituationExgImg",
+        "name": "nptsExecutionSituationExgImg",
+        "component": "nptsExecutionSituationExgImg",
+        "meta": {
+          "title": "成品/料件执行情况表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsImgSummary",
+        "name": "nptsImgSummary",
+        "component": "nptsImgSummary",
+        "meta": {
+          "title": "料件耗用汇总表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsImgConsumeDetailed",
+        "name": "emsImgConsumeDetailed",
+        "component": "emsImgConsumeDetailed",
+        "meta": {
+          "title": "账册-料件耗用明细表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsImgConsumeDetailed",
+        "name": "nptsImgConsumeDetailed",
+        "component": "nptsImgConsumeDetailed",
+        "meta": {
+          "title": "手册-料件耗用明细表",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/rep",
+    "name": "repExg",
+    "component": "Layout",
+    "meta": {
+      "title": "账册报表打印",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "imgExecution",
+        "name": "imgExecution",
+        "component": "imgExecution",
+        "meta": {
+          "title": "料件执行情况表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "exgExecution",
+        "name": "exgExecution",
+        "component": "exgExecution",
+        "meta": {
+          "title": "成品执行情况表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "repInvTrialBalanceStatistics",
+        "name": "RepInvTrialBalanceStatistics",
+        "component": "RepInvTrialBalanceStatistics",
+        "meta": {
+          "title": "账册核销试算统计表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "sBooklist",
+        "name": "sBooklist",
+        "component": "sBooklist",
+        "meta": {
+          "title": "边角料执行情况(手册)",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "zBooklist",
+        "name": "zBooklist",
+        "component": "zBooklist",
+        "meta": {
+          "title": "边角料执行情况(账册)",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "inAndOutExecutionImg",
+        "name": "inAndOutExecutionImg",
+        "component": "inAndOutExecutionImg",
+        "meta": {
+          "title": "料件进出情况一览表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "inAndOutExecutionExg",
+        "name": "inAndOutExecutionExg",
+        "component": "inAndOutExecutionExg",
+        "meta": {
+          "title": "成品进出情况一览表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsInAndOutExecutionImg",
+        "name": "nptsInAndOutExecutionImg",
+        "component": "nptsInAndOutExecutionImg",
+        "meta": {
+          "title": "料件进出情况一览表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsInAndOutExecutionExg",
+        "name": "nptsInAndOutExecutionExg",
+        "component": "nptsInAndOutExecutionExg",
+        "meta": {
+          "title": "成品进出情况一览表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsEntryListStatistics",
+        "name": "emsEntryStatistics",
+        "component": "emsEntryStatistics",
+        "meta": {
+          "title": "报关单统计表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsEntryListStatistics",
+        "name": "nptsEntryStatistics",
+        "component": "nptsEntryStatistics",
+        "meta": {
+          "title": "报关单统计表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "outConsumeDetailed",
+        "name": "outConsumeDetailed",
+        "component": "outConsumeDetailed",
+        "meta": {
+          "title": "出口耗用明细表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsOutConsumeDetailed",
+        "name": "nptsOutConsumeDetailed",
+        "component": "nptsOutConsumeDetailed",
+        "meta": {
+          "title": "出口耗用明细表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "RepRawMaterialExgNoBalance",
+        "name": "RepRawMaterialExgNoBalance",
+        "component": "RepRawMaterialExgNoBalance",
+        "meta": {
+          "title": "原料件货号级平衡",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "outConsumeDetailedForEnt",
+        "name": "outConsumeDetailedForEnt",
+        "component": "outConsumeDetailedForEnt",
+        "meta": {
+          "title": "料号级出口耗用明细表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "orderMaterail",
+        "name": "orderMaterail",
+        "component": "orderMaterail",
+        "meta": {
+          "title": "订单材料追溯一览表",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "RepListOfReportingServices",
+        "name": "RepListOfReportingServices",
+        "component": "RepListOfReportingServices",
+        "meta": {
+          "title": "申报服务情况一览表",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  }
+]

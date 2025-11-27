@@ -1,0 +1,91 @@
+{
+  "path": "/code",
+  "name": "code",
+  "component": "Layout",
+  "meta": {
+    "title": "基础设置",
+    "icon": "icon-setting"
+  },
+  "children": [
+    {
+      "path": "post",
+      "name": "Post",
+      "component": "Post",
+      "meta": {
+        "title": "岗位设置"
+      }
+    },
+    {
+      "path": "title",
+      "name": "Title",
+      "component": "Title",
+      "meta": {
+        "title": "基础数据"
+      }
+    },
+    {
+      "path": "grade",
+      "name": "Grade",
+      "component": "Grade",
+      "meta": {
+        "title": "薪等薪档"
+      }
+    },
+    {
+      "path": "assessmentStandard",
+      "name": "AssessmentStandard",
+      "component": "AssessmentStandard",
+      "meta": {
+        "title": "考核项目"
+      }
+    },
+    {
+      "path": "assessmentScale",
+      "name": "AssessmentScale",
+      "component": "AssessmentScale",
+      "meta": {
+        "title": "单项评分标准评分说明"
+      }
+    },
+    {
+      "path": "assessmentDescription",
+      "name": "AssessmentDescription",
+      "component": "AssessmentDescription",
+      "meta": {
+        "title": "月度考核维度设置"
+      }
+    },
+    {
+      "path": "assessmentDescriptionAnnual",
+      "name": "AssessmentDescriptionAnnual",
+      "component": "AssessmentDescriptionAnnual",
+      "meta": {
+        "title": "年度考核维度设置"
+      }
+    },
+    {
+      "path": "assessmentDescription",
+      "name": "AssessmentDescription",
+      "component": "AssessmentDescription",
+      "meta": {
+        "title": "绩效考核维度设置"
+      }
+    },
+    {
+      "path": "systemParameter",
+      "name": "SystemParameter",
+      "component": "SystemParameter",
+      "meta": {
+        "title": "系统参数"
+      }
+    },
+    {
+      "path": "workDate",
+      "name": "WorkDate",
+      "component": "WorkDate",
+      "meta": {
+        "title": "节假日设置"
+      }
+    }
+  ]
+}

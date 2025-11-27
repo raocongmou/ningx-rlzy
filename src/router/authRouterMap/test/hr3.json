@@ -1,0 +1,75 @@
+{
+  "path": "/annualAssessment",
+  "component": "Layout",
+  "name": "annualAssessment",
+  "meta": {
+    "title": "年度考核",
+    "icon": "icon-year-assessment"
+  },
+  "children": [
+    {
+      "path": "hr360AssessmentTemplate",
+      "name": "Hr360AssessmentTemplate",
+      "component": "Hr360AssessmentTemplate",
+      "meta": {
+        "title": "360考核模板"
+      }
+    },
+    {
+      "path": "hr360AssessmentEmployee",
+      "name": "Hr360AssessmentEmployee",
+      "component": "Hr360AssessmentEmployee",
+      "meta": {
+        "title": "内部客户"
+      }
+    },
+    {
+      "path": "hr360Assessment",
+      "name": "Hr360Assessment",
+      "component": "Hr360Assessment",
+      "meta": {
+        "title": "360°考核"
+      }
+    },
+    {
+      "path": "hr360AssessmentQuery",
+      "name": "Hr360AssessmentQuery",
+      "component": "Hr360AssessmentQuery",
+      "meta": { 
+        "title": "360°考核查询"
+      }
+    },
+    {
+      "path": "annualAssessment1Query",
+      "name": "AnnualAssessmentQuery",
+      "component": "AnnualAssessmentQuery",
+      "meta": { 
+        "title": "年终述职查询"
+      }
+    },
+    {
+      "path": "annualAssessment1",
+      "name": "AnnualAssessment",
+      "component": "AnnualAssessment",
+      "meta": {
+        "title": "年度考核"
+      }
+    },
+    {
+      "path": "annualAssessmentVoucher",
+      "name": "AnnualAssessmentVoucher",
+      "component": "AnnualAssessmentVoucher",
+      "meta": {
+        "title": "年终考评汇总"
+      }
+    },
+    {
+      "path": "annualAssessmentDistribution",
+      "name": "AnnualAssessmentDistribution",
+      "component": "AnnualAssessmentDistribution",
+      "meta": {
+        "title": "年终奖"
+      }
+    }
+  ]
+}

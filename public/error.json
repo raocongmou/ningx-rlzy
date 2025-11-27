@@ -1,0 +1,24 @@
+{
+  "code" : 1 ,
+  "data" : [
+    {
+      "bizType" : "出口报关申请单" ,
+      "dclTime" : "2021-05-26" ,
+      "emsNo" :  null ,
+      "errorCause" : "" ,
+      "errorInfo" :  null ,
+      "errorStatus" : "退复核" ,
+      "etpsInnerNo" : null ,
+      "fid" : null ,
+      "inputCopName" : null ,
+      "inputCopNo" : "4302913025" ,
+      "inputerName" : "zptest" ,
+      "oid" : "2c9080cf79a78d930179a7c0160c0028" ,
+      "projectCode" : null ,
+      "retChannel" : null  ,
+      "seqNo" : "CK-20210526-0037"
+    }
+  ] ,
+  "message" : "成功" ,
+  "total" : 1
+}

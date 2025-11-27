@@ -1,0 +1,639 @@
+// cover some element-ui styles
+.el-breadcrumb__inner,
+.el-breadcrumb__inner a {
+  font-weight: 400 !important;
+}
+
+.el-upload {
+  input[type="file"] {
+    display: none !important;
+  }
+}
+
+.el-upload__input {
+  display: none;
+}
+
+.cell {
+  .el-tag {
+    margin-right: 0;
+  }
+
+  .caret-wrapper {
+    margin-top: -10px;
+    margin-bottom: -10px;
+  }
+}
+
+.small-padding {
+  .cell {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+.fixed-width {
+  .el-button--mini {
+    padding: 7px 10px;
+    width: 60px;
+  }
+}
+
+.status-col {
+  .cell {
+    padding: 0 10px;
+    text-align: center;
+
+    .el-tag {
+      margin-right: 0;
+    }
+  }
+}
+
+// to fixed https://github.com/ElemeFE/element/issues/2461
+.el-dialog {
+  transform: none;
+  left: 0;
+  position: relative;
+  margin: 0 auto;
+  .el-dialog__header {
+    border-bottom: none;
+    height: 45px;
+    background-color: rgba(128,128,128,0.3);
+  }
+}
+
+// refine element ui upload
+.upload-container {
+  .el-upload {
+    width: 100%;
+
+    .el-upload-dragger {
+      width: 100%;
+      height: 200px;
+    }
+  }
+}
+
+// dropdown
+.el-dropdown-menu {
+  a {
+    display: block;
+  }
+}
+
+// fix date-picker ui bug in filter-item
+.el-range-editor.el-input__inner {
+  display: inline-flex !important;
+}
+
+.el-date-editor.el-input,
+.el-date-editor--daterange.el-input__inner,
+.el-select {
+  width: 100%;
+}
+
+.mx-2 {
+  margin-left: 0.5rem !important;
+}
+
+.el-tooltip__popper {
+  max-width: 600px !important;
+}
+
+.el-card.noBox,
+.x-table-card--inside {
+  border: none !important;
+  background: none !important;
+  box-shadow: none !important;
+
+  .el-card__body {
+    padding: 0;
+  }
+}
+
+.el-card .el-card__header {
+  font-size: 15px;
+}
+
+/**
+ * form
+ */
+.el-form-item .line {
+  text-align: center;
+}
+
+.el-form-item__content {
+  .error-tip {
+    background-color: #f56c6c;
+    color: #fff;
+    font-size: 12px;
+    line-height: 20px;
+    padding: 5px 10px;
+    min-width: 12px;
+    max-width: 200px;
+    position: absolute;
+    top: 30px;
+    z-index: 999;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+
+    i {
+      position: absolute;
+      height: 0;
+      width: 0;
+      left: 0;
+      top: -8px;
+      border-width: 8px;
+      border-style: dashed;
+      border-color: transparent;
+      border-right-style: solid;
+      border-right-color: #f56c6c;
+    }
+  }
+}
+
+.el-form-item__label {
+  font-weight: 500;
+  color: #000 !important;
+}
+
+.el-form-item--mini.el-form-item,
+.el-form-item--small.el-form-item {
+  margin-bottom: 6px;
+}
+
+.el-form-item {
+  .el-form-item__label,
+  .el-form-item__content {
+    min-height: 28px;
+    // min-height: 40px;
+  }
+}
+
+.el-form-item--xmin {
+  .el-form-item__label,
+  .el-form-item__content {
+    min-height: 20px;
+  }
+}
+
+.el-form-item--mini {
+  .el-form-item__label,
+  .el-form-item__content {
+    min-height: 28px;
+  }
+}
+
+.el-form-item--small {
+  .el-form-item__label,
+  .el-form-item__content {
+    min-height: 28px;
+    line-height: 28px;
+  }
+}
+
+.el-form-item--medium {
+  .el-form-item__label,
+  .el-form-item__content {
+    min-height: 36px;
+  }
+}
+
+.form-box .btn-back {
+  cursor: pointer;
+  width: 46px;
+  display: inline-block;
+  line-height: 46px;
+  text-align: center;
+  float: left;
+  margin-right: 2px;
+  background: rgba(64, 158, 255, 0.96);
+  -webkit-box-shadow: 0 2px 3px #bbb;
+  box-shadow: 0 2px 3px #bbb;
+  border-radius: 4px;
+  transition: all ease 0.2s;
+}
+
+.btn-back i {
+  font-size: 18px;
+  color: #fff;
+}
+
+.btn-back:hover {
+  background: rgba(55, 135, 218, 0.96);
+}
+
+/**
+ * el-menu
+ */
+.el-menu-item {
+  font-size: 13px;
+}
+
+.el-menu-item,
+.el-submenu__title {
+  height: 36px;
+  line-height: 36px;
+  // color:#3485ff !important;
+}
+
+.el-select {
+  width: 100%;
+}
+
+// el-table
+.el-table {
+  thead {
+    color: inherit;
+  }
+  // r-c-m样式修改
+  .has-gutter .gutter {
+    // display: table-cell !important;
+    // width: 17px !important;
+    width: 0px !important;
+  }
+}
+
+.el-table-column--selection .cell {
+  text-overflow: clip;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.el-table--small {
+  th,
+  td {
+    padding: 8px 0;
+  }
+}
+
+/**
+ * el-dialog
+ */
+.el-dialog--table {
+  .el-dialog__body {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+.el-dialog--mini {
+  .el-dialog__body {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .el-dialog__footer {
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+.x-el-timeline--placement-left {
+  margin-left: 132px;
+
+  .el-timeline-item__timestamp {
+    position: absolute;
+    left: -136px;
+    width: 136px;
+    padding-top: 8px;
+  }
+
+  .el-timeline-item__dot {
+    left: -7px;
+  }
+
+  .dot {
+    display: block;
+    width: 24px;
+    height: 24px;
+    line-height: 22px;
+    text-align: center;
+    font-weight: bold;
+    background-color: #fff;
+    border: 1px solid currentColor;
+    border-radius: 20px;
+
+    &.primary {
+      color: $--color-primary;
+    }
+
+    &.success {
+      color: $--color-success;
+    }
+
+    &.warning {
+      color: $--color-warning;
+    }
+
+    &.danger {
+      color: $--color-danger;
+    }
+  }
+}
+
+.el-message-box__content {
+  max-height: 460px;
+  overflow: auto;
+}
+
+/* button */
+.el-button--normal {
+  margin-top: -1px;
+  margin-bottom: -1px;
+  padding: 0 0.5em;
+  font-size: inherit;
+  line-height: inherit;
+
+  & + .el-button--normal {
+    margin-left: 0.25em;
+  }
+}
+
+.el-button--tool {
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+.el-button--large {
+  font-size: 16px;
+  padding: 13px 20px;
+}
+
+.el-button.is-plain {
+  background-color: transparent;
+  //border-color: inherit;
+}
+
+.el-button--primary.is-plain {
+  border-color: $--color-primary;
+}
+
+.el-button--danger.is-plain {
+  border-color: $--color-danger;
+  // border-color: $--color-danger;
+}
+
+.el-button-wrap--action-column {
+  display: inline-block;
+
+  & + & {
+    margin-left: 0.5em;
+  }
+}
+
+.btn--4xlg {
+  padding: 0;
+  line-height: 60px;
+  font-size: 30px;
+  vertical-align: middle;
+}
+
+.x-link-error {
+  &,
+  &:focus {
+    color: #f56c6c;
+  }
+
+  &:hover {
+    color: #f78989;
+  }
+
+  &:active {
+    color: #dd6161;
+  }
+}
+
+.el-autocomplete-suggestion {
+  width: auto !important;
+}
+
+.inputHighlight {
+  input {
+    background-color: rgb(255, 255, 153) !important;
+  }
+}
+
+.el-message-box--lg {
+  width: 880px;
+}
+// r-c-m样式修改
+.el-table .cell,
+// .el-table th,
+// .el-table td,
+.el-table--medium th,
+.el-table--medium td {
+  padding: 0px !important;
+}
+
+.el-input__inner,
+.el-input--medium .el-input__inner,
+.el-input--small .el-input__inner {
+  color: #000 !important;
+}
+.el-textarea__inner {
+  text-align: center;
+  overflow-x: hidden;
+  border: none;
+  overflow-y: hidden;
+  resize: none;
+  color: #000 !important;
+}
+
+.el-table {
+  // min-height: 550px !important;
+}
+
+.el-table th.is-leaf,
+.el-table td {
+  border-bottom: 1px solid #8080804d !important;
+}
+.el-table--border th,
+.el-table--border td {
+  border-right: 1px solid #8080804d !important;
+}
+// 删除图标字体颜色
+.el-icon-delete {
+  color: #fff !important;
+}
+// .el-button--default:nth-child(1){
+//   background-color: $--color-danger !important;
+// }
+.el-button--default[title="删除"] {
+  background-color: $--color-danger !important;
+}
+.el-input--small .el-input__inner {
+  height: 28px !important;
+  line-height: 28px !important;
+}
+
+// 表格高度控制(r-c-m)
+.el-table {
+  tbody {
+    tr {
+      height: 30px !important;
+      padding: 0 !important;
+      td {
+        padding: 0 !important;
+      }
+    }
+  }
+}
+
+// 控制el-row行的高度
+/* .el-row {
+  .el-col {
+    height: 40px !important;
+  }
+} */
+
+.el-form {
+  .el-row {
+    &:last-child {
+      .el-form-item {
+        margin-bottom: 5px;
+      }
+    }
+    // .el-col {
+    //   padding: 0 !important;
+    // }
+  }
+  // .el-form-item__label {
+  //   width: 90px !important;
+  // }
+  // .el-form-item__content {
+  //   margin-left: 90px !important;
+  // }
+  .el-button--small {
+    padding: 7px 15px;
+  }
+}
+.el-card__body {
+  padding: 10px;
+}
+.table-box {
+  .el-table__header-wrapper {
+    .cell {
+      line-height: 30px;
+    }
+  }
+  .el-input__inner {
+    border: none !important;
+  }
+}
+.ex-btn-bar {
+  margin-bottom: 10px;
+}
+.ex-up-btn {
+  display: inline-block;
+  margin: 0 10px;
+}
+// 去掉confirm弹窗的感叹号字体图标
+.el-icon-warning:before {
+  content: "";
+}
+.el-message-box__content {
+  font-size: 18px;
+}
+
+// this.$message.info弹窗样式修改
+.el-message--info {
+  .el-message__content{
+    color: #000 !important;
+    font-size: 20px !important;
+  }
+}
+// this.$message.warning弹窗样式修改
+// .el-message--warning {
+//   // background-color: #e6a23c;
+//   .el-message__content{
+//     color: #000 !important;
+//     font-size: 18px !important;
+//   }
+// }
+// this.$confirm和this.$alert
+.el-message-box{
+  // 头部提示
+  .el-message-box__header {
+    background-color: rgba(128,128,128,.3);
+    .el-message-box__title {
+      // text-indent: 0.8em;
+      span {
+        color: #000;
+      }
+    }
+    // X按钮
+    button {
+      .el-message-box__close.el-icon-close {
+        color: #000;
+      }
+    }
+  }
+  // 内容
+  .el-message-box__content {
+    color: #000;
+    padding: 30px 15px;
+  }
+}
+// el-dialog显示窗口头部样式控制
+.el-icon-close {
+  &:before{
+    color: #000;
+    font-size: 20px;
+  }
+}
+// 得分确认、内容确认、审批状态字体颜色样式
+/* 审批状态样式 */
+.el-row {
+  .el-col.font-color-blue {
+    .el-form-item {
+      .el-form-item__content {
+        .el-select {
+          .el-input {
+            .el-input__inner {
+              color: rgba(0, 0, 255) !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.el-row {
+  .el-col.font-color-red {
+    .el-form-item {
+      .el-form-item__content {
+        .el-select {
+          .el-input {
+            .el-input__inner {
+              color: #ff0000 !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.el-row {
+  .el-col.font-color-green {
+    .el-form-item {
+      .el-form-item__content {
+        .el-select {
+          .el-input {
+            .el-input__inner {
+              color: #833C0B !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+// 下拉框字体颜色
+.el-select-dropdown__item {
+  color: #000;
+}
+// 字段校验错误隐藏
+.el-form-item__error {
+  display: none;
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "path": "/entry",
+    "component": "Layout",
+    "meta": {
+      "title": "报关单",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "importEntryList",
+        "name": "ImportEntryList",
+        "component": "ImportEntryList",
+        "meta": {
+          "title": "进口报关单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "exportEntryList",
+        "name": "ExportEntryList",
+        "component": "ExportEntryList",
+        "meta": {
+          "title": "出口报关单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EntryForEntrust",
+        "name": "EntryForEntrust",
+        "component": "EntryForEntrust",
+        "meta": {
+          "title": "报关单申报",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EntrySignList",
+        "name": "EntrySignList",
+        "component": "EntrySignList",
+        "meta": {
+          "title": "报关员信息",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EntryParamSetting",
+        "name": "EntryParamSetting",
+        "component": "EntryParamSetting",
+        "meta": {
+          "title": "报关单参数设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ExportService",
+        "name": "ExportService",
+        "component": "ExportService",
+        "meta": {
+          "title": "进出口服务",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "LadingShipList",
+        "name": "LadingShipList",
+        "component": "LadingShipList",
+        "meta": {
+          "title": "海运舱单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ImportResumeDeclare",
+        "name": "ImportResumeDeclare",
+        "component": "ImportResumeDeclare",
+        "meta": {
+          "title": "进口概要申报",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EntryHeadCusTax",
+        "name": "EntryHeadCusTax",
+        "component": "EntryHeadCusTax",
+        "meta": {
+          "title": "征税统计",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "EntryHeadCusTaxWarning",
+        "name": "EntryHeadCusTaxWarning",
+        "component": "EntryHeadCusTaxWarning",
+        "meta": {
+          "title": "征税预警",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  }
+]

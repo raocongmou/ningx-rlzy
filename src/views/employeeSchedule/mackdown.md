@@ -1,0 +1,37 @@
+```js
+  "createBy": "string",
+  "createName": "string",
+  "createTime": "2021-09-10T06:24:09.778Z",
+  "deptId": "string",
+  "deptName": "string",
+  "docEntry": "string",
+  "docNo": "string",
+  "docTitle": "员工考核表",
+  "employeeId": "string",
+  "employeeName": "string",
+  "fromDate": "string",
+  "items": [
+    {
+      "content": "string",
+      "coordination": "string",
+      "docEntry": "string",
+      "estimateTime": "string",
+      "id": "string",
+      "incompleteReason": "string",
+      "remark": "string",
+      "responsiblePerson": "string",
+      "scheduleName": "string",
+      "scheduleType": "this,last",
+      "serialNo": 0
+    }
+  ],
+  "month1": 0,
+  "oid": "string",
+  "post": "string",
+  "remark": "string",
+  "toDate": "string",
+  "updateBy": "string",
+  "updateName": "string",
+  "updateTime": "2021-09-10T06:24:09.778Z",
+  "userId": "string",
+  "year1": 0

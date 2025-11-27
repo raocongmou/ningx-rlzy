@@ -1,0 +1,58 @@
+{
+  "mtpckEndprdMarkcd": [
+    {
+      "value": "",
+      "label": "全部"
+    },
+    {
+      "value": "E",
+      "label": "成品"
+    },
+    {
+      "value": "I",
+      "label": "料件"
+    }
+  ],
+  "stockTypecd": [
+    {
+      "value": "",
+      "label": "全部"
+    },
+    {
+      "value": "E",
+      "label": "出库"
+    },
+    {
+      "value": "I",
+      "label": "入库"
+    }
+  ],
+  "entryType": [
+    {
+      "value": "",
+      "label": "全部"
+    },
+    {
+      "value": "I",
+      "label": "进口"
+    },
+    {
+      "value": "E",
+      "label": "出口"
+    }
+  ],
+  "relationBondInvt": [
+    {
+      "value": "",
+      "label": "全部"
+    },
+    {
+      "value": "Y",
+      "label": "已关联"
+    },
+    {
+      "value": "N",
+      "label": "未关联"
+    }
+  ]
+}

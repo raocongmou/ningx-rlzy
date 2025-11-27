@@ -1,0 +1,101 @@
+{
+  "code" : 1 ,
+  "data": {
+    "systemProject": [
+      {
+        "data": [],
+        "projectCode": "BLS-TEMS",
+        "projectName": "加工"
+      },
+      {
+        "data": [],
+        "projectCode": "BLS-BWS",
+        "projectName": "物流"
+      },
+      {
+        "data": [],
+        "projectCode": "BLS-NEMS",
+        "projectName": "关务管理系统"
+      },
+      {
+        "data": [],
+        "projectCode": "BLS-NPTS",
+        "projectName": "加贸手册"
+      }
+    ],
+    "systemUser": {
+      "address": "",
+      "areaCode": "0000",
+      "areaCode2": "0000",
+      "copEnt": {
+        "areaCode": "0000",
+        "areaName": null,
+        "bizType": null,
+        "contacCo": "罗正鹏",
+        "copBusiness": null,
+        "copGbCode": "914302007790310965",
+        "createBy": null,
+        "createName": null,
+        "createTime": null,
+        "customsCode": "4906",
+        "customsName": null,
+        "docType": null,
+        "entAddr": "湖南省株洲市石峰区田心路1号",
+        "entName": "中车株洲电力机车有限公司",
+        "entProperty": null,
+        "entPropertyName": null,
+        "entType": null,
+        "entTypeName": null,
+        "id": null,
+        "inputCopName": null,
+        "inputCopNo": null,
+        "inputerCode": null,
+        "inputerName": null,
+        "lawMan": null,
+        "oid": null,
+        "regDate": null,
+        "regDateEnd": null,
+        "regDateStart": null,
+        "regFund": null,
+        "remarks": null ,
+        "seqNo": null,
+        "telCo": "15973179560",
+        "text": null,
+        "tradeArea": null,
+        "tradeCode": "4302913025",
+        "updateBy": null,
+        "updateName": null,
+        "updateTime": null,
+        "updateTimeEnd": null,
+        "updateTimeStart": null,
+        "validDate": null,
+        "validDateEnd": null,
+        "validDateStart": null,
+        "validFlag": null,
+        "validFlagName": null
+      },
+      "copGbCode": "914302007790310965",
+      "createBy": null,
+      "createName": null,
+      "createTime": null,
+      "customsCode": "4906",
+      "decTime": null,
+      "email": "yx@yx.com",
+      "icCode": "",
+      "inputCopName": "宁兴贸易集团有限公司",
+      "inputCopNo": "4302913025",
+      "inputerCode": null,
+      "inputerName": null,
+      "loginName": "zptest",
+      "orgCode": "914302007790310965",
+      "password": "16d7a4fca7442dda3ad93c9a726597e4",
+      "realName": "高捷",
+      "telephone": "",
+      "userId": "zptest",
+      "userName": "zptest",
+      "userType": "COM"
+    }
+  } ,
+  "message" : "成功" ,
+  "total" :  0
+}

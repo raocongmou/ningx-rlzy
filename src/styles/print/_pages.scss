@@ -1,0 +1,345 @@
+@import "../bootstrap/mixins/clearfix";
+
+.print-paper {
+  margin: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  border: #ccc solid 1px;
+  background-color: #fff;
+}
+
+.pp-box {
+  position: relative;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pp-title {
+  text-align: center;
+  font-size: 22px;
+  line-height: 36px;
+}
+
+/**
+ * #=pp-text
+ *==============================*/
+.pp-text-left {
+  text-align: left;
+}
+
+.pp-text-right {
+  text-align: left;
+}
+
+.pp-text-center {
+  text-align: center;
+}
+
+.pp-text-bold {
+  font-weight: bold;
+}
+
+.pp-text-normal {
+  font-weight: normal;
+}
+
+.pp-text-xs {
+  font-size: 12px;
+}
+
+.pp-text-sm {
+  font-size: 14px;
+}
+
+.pp-text-md {
+  font-size: 16px;
+}
+
+.pp-text-lg {
+  font-size: 18px;
+}
+
+.pp-text-xlg {
+  font-size: 24px;
+}
+
+.pp-text-xxlg {
+  font-size: 32px;
+}
+
+/**
+ * #=pp-field
+ *==============================*/
+.pp-field {
+  display: table;
+  margin: 0;
+  width: 100%;
+}
+
+.pp-field > dt,
+.pp-field > dd,
+.pp-field-tit,
+.pp-field-val {
+  display: table-cell;
+  font-size: inherit;
+  line-height: 1.5;
+  vertical-align: bottom;
+}
+
+.pp-field > dt,
+.pp-field-tit {
+  white-space: nowrap;
+}
+
+.pp-field > dd,
+.pp-field-val {
+  width: 100%;
+  border-bottom: 1px solid #000;
+
+  &:after {
+    display: inline-block;
+    content: '';
+    width: 0;
+    height: 1em;
+    vertical-align: middle;
+  }
+}
+
+/**
+ * #=pp-field-list
+ *============================*/
+.pp-field-list {
+  width: 100%;
+  table-layout: fixed;
+
+  .tr:first-child .td,
+  tr:first-child td {
+    padding-top: 2em !important;
+  }
+
+  .td,
+  td {
+    padding: 0 0.5em 1.5em;
+    vertical-align: bottom;
+  }
+
+  > .td:first-child {
+    padding-top: 2em !important;
+  }
+}
+
+/**
+ * #=pp-field-table
+ *============================*/
+.pp-field-table {
+  width: 100%;
+  table-layout: fixed;
+
+  th, td {
+    padding: 0.5em;
+    vertical-align: bottom;
+    text-align: left;
+  }
+
+  td {
+    border-bottom: 1px solid #000;
+  }
+
+  th, .th {
+    padding-left: 3em;
+    padding-right: 1.5em;
+    font-weight: normal;
+    border-bottom: 1px solid transparent;
+
+    &:first-child {
+      padding-left: 0;
+    }
+  }
+}
+
+/**
+ * #=pp-row
+ *============================*/
+.pp-row {
+  @include clearfix()
+}
+
+.pp-col-1,
+.pp-col-2,
+.pp-col-3,
+.pp-col-4,
+.pp-col-5,
+.pp-col-6,
+.pp-col-7,
+.pp-col-8,
+.pp-col-9,
+.pp-col-10,
+.pp-col-11,
+.pp-col-12 {
+  float: left;
+}
+
+.pp-col-1 {
+  width: 1/12 * 100%;
+}
+
+.pp-col-2 {
+  width: 2/12 * 100%;
+}
+
+.pp-col-3 {
+  width: 3/12 * 100%;
+}
+
+.pp-col-4 {
+  width: 4/12 * 100%;
+}
+
+.pp-col-5 {
+  width: 5/12 * 100%;
+}
+
+.pp-col-6 {
+  width: 6/12 * 100%;
+}
+
+.pp-col-7 {
+  width: 7/12 * 100%;
+}
+
+.pp-col-8 {
+  width: 8/12 * 100%;
+}
+
+.pp-col-9 {
+  width: 9/12 * 100%;
+}
+
+.pp-col-10 {
+  width: 10/12 * 100%;
+}
+
+.pp-col-11 {
+  width: 11/12 * 100%;
+}
+
+.pp-col-12 {
+  width: 12/12 * 100%;
+}
+
+.pp-flex-row {
+  display: table;
+  width: 100%;
+}
+
+.pp-flex-col {
+  display: table-cell;
+  width: 1%;
+}
+
+.pp-flex-col-1 {
+  width: 100%;
+}
+
+.pp-nowrap {
+  white-space: nowrap;
+}
+
+/**
+ * #=pp-m
+ *============================*/
+.pp-mb-0 {
+  margin-bottom: 0;
+}
+
+.pp-mb-1 {
+  margin-bottom: 8px;
+}
+
+.pp-mb-2 {
+  margin-bottom: 16px;
+}
+
+.pp-mb-3 {
+  margin-bottom: 24px;
+}
+
+.pp-mt-0 {
+  margin-top: 0;
+}
+
+.pp-mt-3 {
+  margin-top: 16px;
+}
+
+.pp-ml-1 {
+  margin-left: 8px;
+}
+
+.pp-ml-2 {
+  margin-left: 16px;
+}
+
+.pp-my-0 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.pp-bb-0 {
+  border-bottom: none !important;
+}
+
+/**
+ * #=pp-w
+ *============================*/
+.pp-w-3em {
+  display: inline-block;
+  width: 3em;
+}
+
+/**
+ * #=pp-table
+ *============================*/
+.pp-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th, td {
+    padding: 6px;
+  }
+
+  &.pp-table--border {
+    border-top: 1px solid #000;
+    border-right: 1px solid #000;
+
+    th, td {
+      border-left: 1px solid #000;
+      border-bottom: 1px solid #000;
+    }
+  }
+}
+
+.pp-signature-box {
+  position: relative;
+}
+
+.pp-signature-box__inner {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.pp-signature {
+  display: inline-block;
+  width: 6em;
+
+  & + & {
+    margin-left: 1em;
+  }
+}
+
+.pp-pre {
+  white-space: pre-wrap;
+  word-break: break-all;
+}

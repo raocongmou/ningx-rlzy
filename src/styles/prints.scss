@@ -1,0 +1,613 @@
+@import "var-print";
+
+.print-wrapper {
+  position: relative;
+  margin: 0 auto;
+  max-width: 1200px;
+  min-height: calc(60vh);
+  height: 100%;
+  overflow: hidden;
+}
+
+.print-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0 15px;
+  height: $header-height;
+  color: $header-color;
+  background-color: $header-bg;
+}
+
+.print-main {
+  padding-top: $header-height + 10;
+  height: 100%;
+}
+
+.print-content {
+  height: 100%;
+  overflow-y: auto;
+  background-color: #fff;
+}
+
+/**
+ * print-page
+ */
+.print-page {
+  position: relative;
+  margin: 30px auto 30px;
+  padding: $page-margin $page-margin 0;
+  width: 202mm;
+  height: 287mm;
+  line-height: 1.2;
+  color: #000;
+  font-size: $font-text-size;
+  font-family: $font-text;
+  background: #fff;
+  background-size: 100%;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  box-sizing: border-box;
+  & + .print-page {
+    page-break-before: always;
+  }
+  .print-content {
+    padding: 0 5mm;
+  }
+}
+.print-page--horizontal, .print-page--horizontal .print-content {
+  width: 287mm;
+  height: auto;
+  // box-sizing: border-box;
+}
+
+.print-text-tit {
+  line-height: $title-line-height;
+  font-weight: bold;
+  font-size: $font-title-size;
+  font-family: $font-title;
+}
+
+.print-text-tit-txt {
+  padding-left: 0.5em;
+  line-height: $title-line-height;
+  font-weight: 100;
+  font-size: $font-title-size;
+  font-family: $font-text;
+}
+
+.print-page-title {
+  font-weight: 700;
+  font-size: 18pt;
+  text-align: center;
+  font-family: $font-title;
+  border: none;
+}
+.print-title-bar {
+  padding: 20px 0;
+
+  .tool-item, .action-item {
+    padding: 0 10px;
+    line-height: 34px;
+    font-size: 30px;
+    vertical-align: middle;
+  }
+
+  .tit {
+    display: inline-block;
+    margin: 0 1em;
+    line-height: 36px;
+    font-size: 18px;
+    font-weight: bold;
+    vertical-align: middle;
+  }
+}
+.print-table__row {
+  > td > .txt:before {
+    display: inline-block;
+    content: '';
+  }
+}
+
+.print-page-expand-box {
+  position: relative;
+
+  > .customs-logo,
+  > .logo-box,
+  > .code-box {
+    position: absolute;
+    top: 0;
+  }
+
+  > .customs-logo,
+  > .logo-box {
+    left: 0;
+  }
+
+  > .code-box {
+    right: 0;
+  }
+
+  .bar-code {
+    display: inline-block;
+    margin-right: 1.5mm;
+    vertical-align: top;
+    text-align: center;
+
+    > .cod {
+      display: block;
+    }
+
+    > .cod > img {
+      display: block;
+      width: 66mm;
+      height: 6mm;
+    }
+
+    > .txt {
+      display: block;
+      font-size: 16px;
+      letter-spacing: 0.1em;
+    }
+  }
+
+  .customs-logo,
+  .qr-code {
+    width: 13mm;
+    height: 13mm;
+  }
+}
+
+/**
+ * 单元格文本样式
+ */
+.print-cell-text {
+  margin: 0;
+  padding: 0.5mm 0 0.5mm 0.5em;
+
+  > dt {
+    white-space: nowrap;
+    font-size: 0;
+
+    > span {
+      display: inline-block;
+      vertical-align: middle;
+    }
+  }
+
+  > dd {
+    margin: 0;
+    min-height: 1.15em;
+    line-height: 1.15em;
+  }
+
+  &.inline {
+    font-size: 0;
+
+    > dt, > dd {
+      padding-left: 0.5em;
+      display: inline-block;
+      font-size: $font-text-size;
+      vertical-align: middle;
+    }
+
+    > dt {
+      white-space: nowrap;
+
+      > span {
+        display: inline;
+        line-height: initial;
+      }
+    }
+
+    > dd {
+      padding-left: 0;
+    }
+  }
+}
+
+/**
+ * print-table
+ */
+.print-table {
+  table-layout: fixed;
+  display: table;
+  box-sizing: border-box;
+  margin: 0;
+  width: 100%;
+  border-collapse: collapse;
+  word-break: break-all;
+  word-wrap: break-word;
+  .noBorder {
+    border: none!important;
+    td {
+      border: none!important;
+    }
+  }
+  .boldText {
+    font-weight: bold;
+  }
+  .label-span {
+    display: inline-block;
+    text-align: justify;
+    text-align: inter-ideograph;
+    text-align-last: justify;
+    word-break: break-word;
+    word-wrap: break-word;
+  }
+  .line-span {
+    border-bottom: 1px solid #333;
+    display: inline-block;
+    word-break: break-word;
+    word-wrap: break-word;
+  }
+  .line-span ::after {
+    content: "";
+    display: inline-block;
+    width: 100%;
+  }
+  .secondary-title {
+    height: 26px;
+    td {
+      font-size: 10pt;
+    }
+  }
+  > .tr {
+    display: table-row;
+  }
+
+  td, .td {
+    display: table-cell;
+    // padding: 2px;
+    font-size: 8pt;
+    border: 1px solid #000;
+    box-sizing: border-box;
+  }
+  .ft12 {
+    td, .td {
+      font-size: 10pt;
+    }
+  }
+  th {
+    padding-top: 0.6mm;
+    padding-bottom: 0.6mm;
+    line-height: $title-line-height;
+    text-align: center;
+    font-family: $font-title;
+    font-size: $font-title-size;
+    box-sizing: border-box;
+    border: 1px solid #000;
+  }
+  .print-page-title {
+    font-weight: 700;
+    font-size: 18pt;
+    text-align: center;
+    font-family: $font-title;
+    border: none;
+  }
+  & + .print-table {
+    border-top: 0;
+
+    td, th, .td {
+      border-top: 0
+    }
+  }
+}
+.print-table--list {
+  th {
+    padding-top: 0.6mm;
+    padding-bottom: 0.6mm;
+    line-height: $title-line-height;
+    //font-weight: 100;
+    text-align: center;
+    font-family: $font-title;
+    font-size: $font-title-size;
+  }
+
+  td, th {
+    padding-left: 0;
+    line-height: 3.7mm;
+    border-left: 0;
+    border-right: 0;
+
+    &:last-child {
+      border-right-color: initial;
+      border-right: 1px solid #000;
+    }
+
+    &:first-child {
+      padding-left: 0.5em;
+      border-left: 1px solid #000;
+    }
+  }
+
+  > tbody {
+    td {
+      vertical-align: top;
+      border-style: dashed;
+      border-bottom-color: initial;
+    }
+
+    tr:first-child td {
+      padding-top: 1mm;
+    }
+
+    tr:last-child td {
+      padding-bottom: 1mm;
+      // border-bottom-color: initial;
+      border-bottom: 1px solid #000;
+    }
+  }
+}
+.print-table--md {
+  td, .td {
+    padding-top: 0.25em;
+    padding-bottom: 0.25em;
+  }
+}
+
+.print-table-noborder {
+  border-color: transparent !important;
+
+  .print-table, table, td, th, .td {
+    border-color: transparent !important;
+  }
+}
+
+// 套打
+.print-undress {
+  .print-page-title, .print-text-tit, .print-table th {
+    visibility: hidden;
+  }
+
+  .print-table, table, td, th, .td {
+    border-color: transparent !important;
+  }
+}
+
+//只读模式，不限制高度
+.print-readonly {
+  height: auto !important;
+  padding-bottom: $page-margin;
+}
+
+@media print {
+  html {
+    &, body,
+    .app-wrapper,
+    .app-main,
+    .print-wrapper,
+    .print-main,
+    .print-content,
+    .container-fluid,
+    .client-wrapper,
+    .client-header,
+    .client-main {
+      position: static;
+      margin: 0;
+      padding: 0;
+      height: auto;
+      width: auto;
+      overflow: hidden;
+    }
+
+    body > * {
+      display: none;
+    }
+
+    // 打印预览为内页时
+    body > .app {
+      display: block;
+
+      .client-wrapper,
+      .app-wrapper {
+        display: block;
+
+        > * {
+          display: none;
+        }
+
+        > .client-main,
+        > .app-main {
+          display: block;
+        }
+      }
+    }
+
+    body > .print-wrapper {
+      display: block;
+    }
+
+    .print-header {
+      display: none;
+    }
+
+    .print-page {
+      margin: 0;
+      height: 297mm - $page-margin;
+      box-shadow: none;
+    }
+
+    .print-page--horizontal {
+      width: 290mm !important;;
+      height: 209mm !important;
+    }
+  }
+
+  html {
+    &, body {
+      overflow: auto;
+    }
+
+    .print-wrapper {
+      height: auto !important;
+    }
+  }
+}
+
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+/** ============lodop-print================ */
+.lodop-print-page {
+  margin: 20px auto;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+
+.lodop-print-page__body + .lodop-print-page__body {
+  page-break-before: always;
+}
+
+.lodop-print-page--page-manifest {
+  .top-title {
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 5px;
+  }
+
+  table p {
+    margin-bottom: 0;
+    line-height: 5mm;
+  }
+}
+
+.lodop-print-page--page-container-info {
+  .top-title {
+    text-align: center !important;
+    font-size: 18px !important;
+    padding-bottom: 5px !important;
+  }
+
+  table {
+    width: 100%;
+    border-right: 1px solid #666 !important;
+    border-bottom: 1px solid #666 !important;
+  }
+
+  table td {
+    border-left: 1px solid #666 !important;
+    border-top: 1px solid #666 !important;
+  }
+}
+
+
+.print-page--lodop {
+  margin: 0;
+  padding: 0 !important;
+  width: 100%;
+  height: auto;
+  box-shadow: none;
+  background: none;
+
+  &.print-page--horizontal {
+    height: auto;
+  }
+  .print-table {
+    td, .td {
+      vertical-align: top;
+    }
+  }
+}
+
+.print-wrapper--lodop-print {
+  height: 100vh;
+
+  .print-header {
+    height: 80px;
+    padding-top: 20px;
+  }
+
+  .print-main {
+    padding-top: 90px;
+  }
+}
+.list-inline {
+  list-style: none;
+}
+.list-inline-item {
+  display: inline-block;
+  &:not(:last-child) {
+    margin-right: 0.5rem;
+  }
+}
+
+.print-page-table {
+  height: auto;
+  &.print-table {
+    width: 200mm;
+    &.print-table--horizontal {
+      width: 287mm;
+    }
+    caption {
+      height: 0;
+      .table-title {
+        font-size: 16pt;
+        padding: 5mm 0;
+      }
+    }
+    td, .td, th, .th {
+      padding: 2mm 1mm;
+      display: table-cell;
+    }
+    .table-div {
+      display: table;
+      width: 100%;
+      .td {
+        border-top: none;
+        &.em1 {
+          width: 2%;
+        }
+        &.em2 {
+          width: 3.7%;
+        }
+        &.em3 {
+          width: 4.6%;
+        }
+        &.em4 {
+          width: 6%;
+        }
+        &.em5 {
+          width: 7%;
+        }
+        &.em6 {
+          width: 8%;
+        }
+        &.em7 {
+          width: 9%;
+        }
+      }
+    }
+    .center-tr {
+      td, .td, th, .th {
+        text-align: center
+      }
+    }
+    .table-tr {
+      &>td, &>.td, &>th, &>.th {
+        border-bottom: none;
+        border-top: none;
+      }
+    }
+    .noPadding {
+      &>td, &>.td, &>th, &>.th {
+        padding: 0;
+      }
+      &>td {
+        .td:first-child {
+          border-left: none;
+        }
+        .td:last-child  {
+          border-right: none;
+        }
+      }
+    }
+    .bold-tr {
+      td, .td, th, .th {
+        font-weight: bold;
+      }
+    }
+  }
+}

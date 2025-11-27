@@ -1,0 +1,91 @@
+{
+  "path": "/report",
+  "component": "Layout",
+  "name": "report",
+  "meta": {
+    "title": "统计报表",
+    "icon": "icon-report"
+  },
+  "children": [
+    {
+      "path": "hireReport",
+      "name": "HireReport",
+      "component": "HireReport",
+      "meta": {
+        "title": "入职报表"
+      }
+    },
+    {
+      "path": "leaveReport",
+      "name": "LeaveReport",
+      "component": "LeaveReport",
+      "meta": {
+        "title": "离职报表"
+      }
+    },
+    {
+      "path": "statementReport",
+      "name": "StatementReport",
+      "component": "StatementReport",
+      "meta": {
+        "title": "人事统计报表"
+      }
+    },
+    {
+      "path": "contractReport",
+      "name": "ContractReport",
+      "component": "ContractReport",
+      "meta": {
+        "title": "合同续签报表"
+      }
+    },
+    {
+      "path": "assessmentReport",
+      "name": "AssessmentReport",
+      "component": "AssessmentReport",
+      "meta": {
+        "title": "部门月度绩效考核人数统计表"
+      }
+    },
+    {
+      "path": "monthAssessmentReport",
+      "name": "MonthAssessmentReport",
+      "component": "MonthAssessmentReport",
+      "meta": {
+        "title": "各部门月度绩效考核人数统计表"
+      }
+    },
+    {
+      "path": "annualAssessmentReport",
+      "name": "AnnualAssessmentReport",
+      "component": "AnnualAssessmentReport",
+      "meta": {
+        "title": "年度绩效考核等级统计表"
+      }
+    },
+    {
+      "path": "assessmentCrossReport",
+      "name": "AssessmentCrossReport",
+      "component": "AssessmentCrossReport",
+      "meta": {
+        "title": "月度分数汇总表"
+      }
+    },
+    {
+      "path": "changeAndRewardReport",
+      "name": "ChangeAndRewardReport",
+      "component": "ChangeAndRewardReport",
+      "meta": {
+        "title": "人员奖惩变动报表"
+      }
+    },
+    {
+      "path": "salaryReport",
+      "name": "SalaryReport",
+      "component": "SalaryReport",
+      "meta": {
+        "title": "调薪报表"
+      }
+    }
+  ]
+}

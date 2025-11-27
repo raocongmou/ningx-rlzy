@@ -1,0 +1,65 @@
+@function imgUrl($name) {
+  @return url('../assets/img/'+ $name + '.png')
+}
+
+
+[class^="imgicon-"], [class*=" imgicon-"] {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: middle;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+}
+
+// 应用中心
+.imgicon-app-hs-code{
+  background-image: imgUrl('icon-app-hs-code');
+}
+.imgicon-app-hs-fx{
+  background-image: imgUrl('icon-app-hs-fx');
+}
+.imgicon-app-hs-fx2{
+  background-image: imgUrl('icon-app-hs-fx2');
+}
+.imgicon-app-hs-query{
+  background-image: imgUrl('icon-app-hs-query');
+}
+.imgicon-app-hs-user-info{
+  background-image: imgUrl('icon-app-hs-user-info');
+}
+
+// 客户端
+.imgicon-task {
+  background-image: imgUrl('icon-client-nav-task')
+}
+
+.imgicon-list {
+  background-image: imgUrl('icon-client-nav-list')
+}
+
+.imgicon-apps {
+  background-image: imgUrl('icon-client-nav-apps')
+}
+// 财务
+.imgicon-financing {
+  background-image: imgUrl('icon-nav-financing')
+}
+
+.imgicon-checkAccounts {
+  background-image: imgUrl('icon-checkAccounts')
+}
+
+.imgicon-keepAccounts {
+  background-image: imgUrl('icon-keepAccounts')
+}
+
+.imgicon-scheme {
+  background-image: imgUrl('icon-scheme')
+}
+
+.imgicon-monthly {
+  background-image: imgUrl('icon-monthly')
+}
+
+

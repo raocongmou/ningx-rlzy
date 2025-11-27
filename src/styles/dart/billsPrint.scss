@@ -1,0 +1,72 @@
+/**
+ * print-table
+ */
+ .print-table {
+  table-layout: fixed;
+  display: table;
+  box-sizing: border-box;
+  margin: 0;
+  width: 100%;
+  font-family: "Microsoft YaHei";
+  // font-family: 'Times New Roman', Times, serif;
+  border-collapse: collapse;
+  word-break: break-all;
+  .noBorder {
+    border: none!important;
+    td {
+      border: none!important;
+    }
+  }
+  .boldText {
+    font-weight: bold;
+  }
+  .label-span {
+    display: inline-block;
+    text-align: justify;
+    text-align: inter-ideograph;
+    text-align-last: justify;
+    word-break: break-word;
+  }
+  .line-span {
+    border-bottom: 1px solid #333;
+    display: inline-block;
+    word-break: break-word;
+  }
+  .line-span ::after {
+    content: "";
+    display: inline-block;
+    width: 100%;
+  }
+  .secondary-title {
+    height: 26px;
+    td {
+      font-size: 10pt;
+    }
+  }
+  > .tr {
+    display: table-row;
+  }
+
+  td, .td {
+    display: table-cell;
+    border: 1px solid #000;
+    box-sizing: border-box;
+  }
+  .ft12 {
+    td, .td {
+      font-size: 10pt;
+    }
+  }
+  .print-page-title {
+    font-weight: 700;
+    font-size: 22pt;
+    text-align: center;
+    border: none;
+  }
+  & + .print-table {
+    border-top: 0;
+    td, th, .td {
+      border-top: 0
+    }
+  }
+}

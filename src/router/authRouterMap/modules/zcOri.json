@@ -1,0 +1,57 @@
+[
+  {
+    "path": "/zcOri",
+    "component": "Layout",
+    "meta": {
+      "title": "物料原产地管理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "ImportOrigin",
+        "name": "ImportOrigin",
+        "component": "ImportOrigin",
+        "meta": {
+          "title": "进口物料原产地维护",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ExportOrigin",
+        "name": "ExportOrigin",
+        "component": "ExportOrigin",
+        "meta": {
+          "title": "出口产品原产地维护",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "OriginCertificate",
+        "name": "OriginCertificate",
+        "component": "OriginCertificate",
+        "meta": {
+          "title": "原产地证备案管理",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "OriginWarning",
+        "name": "OriginWarning",
+        "component": "OriginWarning",
+        "meta": {
+          "title": "原产地证管理预警",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "OriginFta",
+        "name": "OriginFta",
+        "component": "OriginFta",
+        "meta": {
+          "title": "协定税率查询",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  }
+]

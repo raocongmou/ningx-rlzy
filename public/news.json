@@ -1,0 +1,36 @@
+{
+  "code" : 1 ,
+  "data" : [
+    {
+      "acmpFormFileNm" : "" ,
+      "acmpFormFilePath" : "" ,
+      "baselocation" : null ,
+      "chkStatus" : "" ,
+      "chkTime" : null ,
+      "createId" : "zptest" ,
+      "createName" : "小张" ,
+      "createTime" : "2021-06-07 10:00:51" ,
+      "createTimeEnd" : null ,
+      "createTimeStart" : null ,
+      "decTime" : "2021-06-07 10:00:51" ,
+      "fileName" : "" ,
+      "inputCopName" : "中车株洲电力机车有限公司" ,
+      "inputCopNo" : "4302913025" ,
+      "isPublish" : "Y" ,
+      "newsContent" : "<p>test</p>" ,
+      "newsTitle" : "test" ,
+      "newsType" : "1" ,
+      "oid" : "2c9080cf79d65bd80179e4337ea5000f" ,
+      "publishId" : "zptest" ,
+      "publishName" : "小张" ,
+      "publishTime" : "2021-06-07" ,
+      "publishTimeEnd" :  null ,
+      "publishTimeStart" :  null ,
+      "updateId" : "zptest" ,
+      "updateName" : "小张" ,
+      "updateTime" : "2021-06-07 10:00:51"
+    }
+  ] ,
+  "message" : "成功" ,
+  "total" : 1
+}

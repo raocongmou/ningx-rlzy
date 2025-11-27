@@ -1,0 +1,19 @@
+@import '~@/assets/font/fx-led/stylesheet.css';
+@import './variables.scss';
+@import './mixin.scss';
+@import './transition.scss';
+@import './element-ui-patch.scss';
+@import './sidebar.scss';
+@import './btn.scss';
+@import './layout.scss';
+@import './layout-bls.scss';
+@import './content.scss';
+//组件
+@import "./components/utils";
+@import "./components/imgicon";
+//模块
+@import "./x-form";
+@import "./x-form-min";
+// 主题
+//@import './theme-bls.scss';
+//@import './theme-zc.scss';

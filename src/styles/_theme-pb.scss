@@ -1,0 +1,172 @@
+body {
+  background-color: #eee;
+}
+
+#app {
+  .sidebar-container {
+    bottom: 51px;
+    //background-image: url("~@/assets/theme-pb/img/menu_bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 2px bottom;
+    box-shadow: 1px 0 2px 0 #CCCCCC;
+  }
+}
+
+#app .side-menu {
+  padding: 0;
+
+  > .menu-wrapper {
+    > a {
+      border-left: 5px solid transparent;
+    }
+
+    > a,
+    > .el-submenu {
+      margin-bottom: 0;
+    }
+
+    > .el-submenu {
+      > .el-menu {
+        border: none !important;
+        box-shadow: 0 4px 5px 0 rgba(116, 71, 78, 0.1);
+        border-radius: 0 0 4px 4px;
+      }
+    }
+  }
+
+  .el-submenu__title {
+    padding-right: 0;
+    border-left: 5px solid transparent;
+    box-shadow: 0 4px 5px 0 rgba(116, 71, 78, 0.1);
+  }
+
+  .el-submenu__title i {
+    color: currentColor;
+  }
+
+  .is-opened > .el-submenu__title {
+    background-color: rgba(255, 255, 255, .5) !important;
+  }
+
+  .is-active > .el-submenu__title {
+    border-left-color: currentColor;
+    background-color: rgba(255, 255, 255, .5) !important;
+  }
+
+}
+
+.app-wrapper {
+  .formBox,
+  .tab-box,
+  .el-card.is-always-shadow {
+    border-color: transparent;
+    border-radius: 6px;
+    box-shadow: 0 20px 20px 0 rgba(116, 71, 78, 0.06);
+  }
+
+  .app-main {
+    .el-table__body .special-row {
+      color: #f35959;
+    }
+
+    .el-textarea.is-disabled .el-textarea__inner,
+    .el-input.is-disabled .el-input__inner {
+      color: #5a5a5a;
+    }
+  }
+
+  .el-checkbox__input.is-disabled .el-checkbox__inner {
+    background-color: #dbe1ec;
+  }
+
+  .exportExcelloading {
+    border: 1px solid #d3d4d3;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 0 3px 0 rgba(0, 0, 0, 0.04);
+
+    .el-loading-spinner i, .el-loading-text {
+      color: #666;
+    }
+  }
+}
+
+.navbar {
+  //background-image: url('~@/assets/theme-pb/img/header_bg.png');
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1) !important;
+  z-index: 1002;
+}
+
+#app .app-inner {
+  bottom: 51px;
+}
+
+.tags-view-container {
+  box-shadow: none !important;
+  background-color: transparent !important;
+
+  .tags-view-wrapper .tags-view-item {
+    border-radius: 4px;
+  }
+}
+
+.logo-box {
+  height: 40px;
+  line-height: 40px;
+}
+
+.sub-logo {
+  color: #695656
+}
+
+.el-card,
+.el-table {
+  color: #695656
+}
+
+.info-box {
+  background: transparent !important;
+}
+
+.el-menu-title,
+.el-submenu__title,
+.el-menu-item {
+  font-size: 16px;
+}
+
+/**
+ * 登录
+ */
+.page-login body {
+  background-image: url('~@/assets/theme-pb/img/login-bg.jpg') !important;
+}
+
+.logo {
+  background-image: url('~@/assets/theme-pb/img/logo.png') !important;
+}
+
+.page-login .login-container .login-form {
+  background-image: url('~@/assets/theme-pb/img/login-bg2.png') !important;
+}
+
+
+.bg-logo {
+  position: fixed;
+  top: 26px;
+  left: 44px;
+  width: 243px;
+  height: 78px;
+  background: url('~@/assets/theme-pb/img/logo-w.png') no-repeat;
+}
+
+
+.logo.logo--white {
+  height: 47px;
+  width: 140px;
+  background-image: url('~@/assets/theme-pb/img/logo3.png') !important;
+}
+
+.dashboard .card-box--dashboard {
+  background-image: url('~@/assets/theme-pb/img/pane-bg2.png') !important;
+}

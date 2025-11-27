@@ -1,0 +1,431 @@
+[
+  {
+    "path": "/codCus",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "paramsSetting",
+        "name": "paramsSetting",
+        "component": "paramsSetting",
+        "meta": {
+          "title": "系统参数设置",
+          "icon": "icon-form"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "component": "Layout",
+    "children": [
+      {
+        "path": "pwdValidateRules",
+        "name": "pwdValidateRules",
+        "component": "pwdValidateRules",
+        "meta": {
+          "title": "密码策略",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/handBook",
+    "name": "handBook",
+    "component": "Layout",
+    "meta": {
+      "title": "手册进出口通关",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "importGoods",
+        "name": "nptsImportGoods",
+        "component": "nptsImportGoods",
+        "meta": {
+          "title": "进口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "exportGoods",
+        "name": "nptsExportGoods",
+        "component": "nptsExportGoods",
+        "meta": {
+          "title": "出口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "gTnptsImport",
+        "name": "gTnptsImport",
+        "component": "gTnptsImport",
+        "meta": {
+          "title": "一般贸易进口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "gTnptsExport",
+        "name": "gTnptsExport",
+        "component": "gTnptsExport",
+        "meta": {
+          "title": "一般贸易出口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "initalTemplateImport",
+        "name": "nptsinitalTemplateImport",
+        "component": "nptsinitalTemplateImport",
+        "meta": {
+          "title": "进口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "initalTemplateExport",
+        "name": "nptsinitalTemplateExport",
+        "component": "nptsinitalTemplateExport",
+        "meta": {
+          "title": "出口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsImportTemplate",
+        "name": "nptsImportTemplate",
+        "component": "nptsImportTemplate",
+        "meta": {
+          "title": "一般贸易进口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "nptsExportTemplate",
+        "name": "nptsExportTemplate",
+        "component": "nptsExportTemplate",
+        "meta": {
+          "title": "一般贸易出口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "deviceMeger",
+        "name": "deviceMeger",
+        "component": "deviceMeger",
+        "meta": {
+          "title": "不作价设备使用情况",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "ImportGoodsReceNote",
+        "name": "ImportGoodsReceNote",
+        "component": "ImportGoodsReceNote",
+        "meta": {
+          "title": "到货通知单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "paymentBookNpts",
+        "name": "paymentBookNpts",
+        "component": "paymentBookNpts",
+        "meta": {
+          "title": "专用缴款书",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/accountBook",
+    "name": "accountBook",
+    "component": "Layout",
+    "meta": {
+      "title": "账册进出口通关",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "importGoods",
+        "name": "emsImportGoods",
+        "component": "emsImportGoods",
+        "meta": {
+          "title": "进口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "exportGoods",
+        "name": "emsExportGoods",
+        "component": "emsExportGoods",
+        "meta": {
+          "title": "出口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "gTemsImport",
+        "name": "gTemsImport",
+        "component": "gTemsImport",
+        "meta": {
+          "title": "一般贸易进口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "gTemsExport",
+        "name": "gTemsExport",
+        "component": "gTemsExport",
+        "meta": {
+          "title": "一般贸易出口资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "initalTemplateImport",
+        "name": "initalTemplateImport",
+        "component": "initalTemplateImport",
+        "meta": {
+          "title": "进口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "initalTemplateExport",
+        "name": "emsinitalTemplateExport",
+        "component": "emsinitalTemplateExport",
+        "meta": {
+          "title": "出口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsImportTemplate",
+        "name": "emsImportTemplate",
+        "component": "emsImportTemplate",
+        "meta": {
+          "title": "一般贸易进口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsExportTemplate",
+        "name": "emsExportTemplate",
+        "component": "emsExportTemplate",
+        "meta": {
+          "title": "一般贸易出口资料初始值设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "emsInternalControlVer",
+        "name": "emsInternalControlVer",
+        "component": "emsInternalControlVer",
+        "meta": {
+          "title": "企业订单内控管理",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "reviewAccount",
+        "name": "reviewAccount",
+        "component": "reviewAccount",
+        "meta": {
+          "title": "进出口复核人设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "reviewHandbook",
+        "name": "reviewHandbook",
+        "component": "reviewHandbook",
+        "meta": {
+          "title": "进出口复核人设置",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "paymentBook",
+        "name": "paymentBook",
+        "component": "paymentBook",
+        "meta": {
+          "title": "专用缴款书",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "entryInvoiceOrder",
+        "name": "entryInvoiceOrder",
+        "component": "entryInvoiceOrder",
+        "meta": {
+          "title": "报关单关联订单号发票号",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "entryAssociative",
+        "name": "entryAssociative",
+        "component": "entryAssociative",
+        "meta": {
+          "title": "报关单关联编号",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/log",
+    "name": "log",
+    "component": "Layout",
+    "hidden": true,
+    "children": [
+      {
+        "path": "optLog",
+        "name": "optLog",
+        "component": "optLog",
+        "meta": {
+          "title": "日志查询",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/order",
+    "name": "order",
+    "component": "Layout",
+    "meta": {
+      "title": "订单管理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "orderInfor",
+        "name": "orderInfor",
+        "component": "orderInfor",
+        "meta": {
+          "title": "企业订单资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "orderLoss",
+        "name": "orderLoss",
+        "component": "orderLoss",
+        "meta": {
+          "title": "订单单损耗资料",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "orderHand",
+        "name": "orderHand",
+        "component": "orderHand",
+        "meta": {
+          "title": "手册关联订单",
+          "icon": "icon-table"
+        }
+      },
+      {
+        "path": "orderCheck",
+        "name": "orderCheck",
+        "component": "orderCheck",
+        "meta": {
+          "title": "核注清单关联订单",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/cop",
+    "name": "remind",
+    "hidden": true,
+    "component": "Layout",
+    "children": [
+      {
+        "path": "remindMessage",
+        "name": "remindMessage",
+        "component": "remindMessage",
+        "meta": {
+          "title": "升级提醒设置",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/exchangeRate",
+    "name": "exchangeRate",
+    "hidden": true,
+    "component": "Layout",
+    "meta": {
+      "title": "汇率管理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "RmbExchangeRate",
+        "name": "RmbExchangeRate",
+        "component": "RmbExchangeRate",
+        "meta": {
+          "title": "人民币日汇率中间价",
+          "icon": "icon-form"
+        }
+      },
+      {
+        "path": "ExchangeRateM",
+        "name": "ExchangeRateM",
+        "component": "ExchangeRateM",
+        "meta": {
+          "title": "企业汇率管理",
+          "icon": "icon-form"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "name": "huaLuData",
+    "component": "Layout",
+    "meta": {
+      "title": "华录松下数据处理",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "huaLuData",
+        "name": "huaLuData",
+        "component": "huaLuData",
+        "meta": {
+          "title": "上下传处理日志",
+          "icon": "icon-form"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/cop/hlOutboundDeliveryOrder",
+    "component": "Layout",
+    "name": "hlOutboundDeliveryOrder",
+    "meta": {
+      "title": "海亮出库单",
+      "icon": "icon-folder"
+    },
+    "children": [
+      {
+        "path": "odoManage",
+        "name": "odoManage",
+        "component": "odoManage",
+        "meta": {
+          "title": "海亮出库单管理",
+          "icon": "icon-table"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "path": "/assessment",
+  "component": "Layout",
+  "meta": {
+    "title": "绩效考核",
+    "icon": "icon-assessment"
+  },
+  "children": [
+    {
+      "path": "employeeSchedule",
+      "name": "EmployeeSchedule",
+      "component": "EmployeeSchedule",
+      "meta": {
+        "title": "月度工作计划"
+      }
+    },
+    {
+      "path": "employeeAssessment",
+      "name": "EmployeeAssessment",
+      "component": "EmployeeAssessment",
+      "meta": {
+        "title": "月度绩效考核"
+      }
+    },
+    {
+      "path": "deptAssessment",
+      "name": "DeptAssessment",
+      "component": "DeptAssessment",
+      "meta": {
+        "title": "职能部门考评汇总表"
+      }
+    },
+    {
+      "path": "assessmentAppeal",
+      "name": "AssessmentAppeal",
+      "component": "AssessmentAppeal",
+      "meta": {
+        "title": "申诉管理"
+      }
+    },
+    {
+      "path": "employeeBonus",
+      "name": "EmployeeBonus",
+      "component": "EmployeeBonus",
+      "meta": {
+        "title": "职能部门绩效奖"
+      }
+    },
+    {
+      "path": "bonusDistribution",
+      "name": "BonusDistribution",
+      "component": "BonusDistribution",
+      "meta": {
+        "title": "业务部门业绩分配"
+      }
+    },
+    {
+      "path": "gzVoucher",
+      "name": "GzVoucher",
+      "component": "GzVoucher",
+      "meta": {
+        "title": "工资单审核"
+      }
+    }
+  ]
+}
